@@ -1,0 +1,19 @@
+# Object Detection (yolo/ particularly pytorch)
+ultralytics
+
+# Computer Vision
+opencv-python
+mediapipe
+
+# Machine Learning
+scikit-learn
+
+# Data Processing
+numpy<2
+pandas
+
+# Model Serialization
+joblib
+
+# Visualization
+matplotlib
