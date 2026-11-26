@@ -1,19 +1,24 @@
-# Object Detection (yolo/ particularly pytorch)
-ultralytics
+# Python 3.11. Exact versions tested together on 2026-11-25.
+# Only the direct dependencies are pinned; pip resolves the rest.
+
+# Object Detection (YOLO, pulls in PyTorch)
+ultralytics==8.4.216
+torch==2.15.0
+torchvision==0.29.2
 
 # Computer Vision
-opencv-python
-mediapipe
+opencv-python==4.11.0.86
+mediapipe==1.2.3          # 1.x: Tasks API only (mp.solutions was removed)
 
 # Machine Learning
-scikit-learn
+scikit-learn==1.9.1
 
 # Data Processing
-numpy<2
-pandas
+numpy==1.26.4
+pandas==3.0.6
 
 # Model Serialization
-joblib
+joblib==1.6.0
 
 # Visualization
-matplotlib
+matplotlib==3.11.2

@@ -7,17 +7,26 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Models
+# Models and weights (ultralytics downloads yolov8n.pt into the folder you run from)
+*.pt
 models/*.pkl
-models/*.pt
 
-# Dataset
-data/
+# Data: ignore images, keep the CSVs
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/**/*.mp4
 
-# IDE
+# Generated output
+runs/
+outputs/
+db/*.sqlite
+
+# IDE / OS
 .vscode/
 .idea/
-
-# OS
 .DS_Store
 Thumbs.db
+
+# MediaPipe task models
+models/*.task
