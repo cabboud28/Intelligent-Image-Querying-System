@@ -6,19 +6,19 @@ Pipeline: **YOLO** (objects) → **MediaPipe Pose** (keypoints) → **features**
 Tick items as you go (`[x]`). Each phase ends with a **Done when** line; don't start
 the next phase until it holds.
 
-## Status (updated 2026-11-26)
+## Status (updated 2026-11-28)
 
 | Phase | Status |
 |---|---|
 | Decisions | ✅ Fixed |
-| 0. Setup | 🟡 Done and tested on 6 real photos; only the commit is left (yours) |
-| 1. Spatial model | ⬜ Not started (next) |
+| 0. Setup | ✅ Done, tested on 6 real photos, committed and pushed |
+| 1. Spatial model | 🟡 Done on branch `feature/spatial-model`; only the commit is left (yours) |
 | 2. Semantic model | ⬜ Not started (start collecting SET1 images now) |
 | 3. Validation | ⬜ Not started |
 | 4. Database and queries | ⬜ Not started |
 | 5. Evaluation, report, demo | ⬜ Not started |
 
-**Next up:** commit → Phase 1 (`features.py`).
+**Next up:** commit Phase 1 → Phase 2 (collect SET1 images, holding_hands first).
 
 **What exists now:**
 - `src/detection/yolo_detector.py`: hybrid detector (`YOLODetector().detect(img)` → list of `{label, class_name, confidence, bbox}`)
@@ -30,10 +30,11 @@ the next phase until it holds.
 ## Decisions (fixed)
 
 - [x] **Semantic classes (5):** `no_interaction`, `handshake`, `high_five`, `hug`, `holding_hands` (the brief's labels 0 and 5 are merged)
-- [x] **Spatial model:** one Random Forest with two outputs: `direction` ∈ {overlap, left, right, above, below} and `distance` ∈ {near, far}
-- [x] **Spatial pair order:** A = object with the smaller x-center; the label describes A relative to B; the inverse is derived by rule
+- [x] **Spatial model:** one Random Forest with two outputs (chosen over SVM by grouped cross-validation on real pairs): `direction` ∈ {overlap, left, right, above, below} and `distance` ∈ {near, far}
+- [x] **Spatial pair order:** no fixed order. Training uses every pair in BOTH orders (otherwise "right" never occurs); at query time one prediction gives A→B and B→A is its inverse
 - [x] **Semantic pair order:** person 1 = left person, person 2 = right person
 - [x] **Δ convention:** Δx = Bx − Ax, Δy = By − Ay. Δx > 0 → A left of B; Δy > 0 → A above B
+- [x] **Object priority:** person > car > tree, then the largest first, when an image has more objects than the cap (10)
 - [x] **Pose API:** MediaPipe 1.2.3 Tasks API (`PoseLandmarker`), because `mp.solutions` was removed
 - [x] **Detection (hybrid):** COCO (`yolov8n.pt`, conf ≥ 0.4) for person + car, Open Images (`yolov8n-oiv7.pt`) for tree only, with `tree_conf = 0.03`. Open Images found people poorly (0.21–0.35) and scores trees 0.03–0.08 even when the box is right; the larger s/m models were no better
 - [x] `tree_conf = 0.03` confirmed on 6 photos: "Tree" scored 0.03–0.29 on real trees, while photos with no trees peaked at 0.017 (no false trees)
@@ -81,27 +82,45 @@ the next phase until it holds.
 ## Phase 1: Spatial model (`src/feature_extraction/`, `src/classification/`)
 
 **Features** (`src/feature_extraction/features.py`)
-- [ ] `iou(boxA, boxB)`, tested on 3 hand-computed cases (identical → 1, disjoint → 0, half overlap ≈ 0.33)
-- [ ] `spatial_features(boxA, boxB, W, H)` → `[Ax, Ay, Bx, By, dx, dy, wA, hA, wB, hB, iou]`, all normalized by W/H
+- [x] `iou(boxA, boxB)`, tested on hand-computed cases (identical → 1, disjoint → 0, touching → 0, half overlap = 1/3)
+- [x] `spatial_features(boxA, boxB, W, H)` → `[Ax, Ay, Bx, By, dx, dy, wA, hA, wB, hB, iou, cover]`, normalized by W/H
+- [x] Extra feature `cover` = intersection ÷ smaller box area. A person in front of a car has IoU ≈ 0.08 but cover ≈ 0.6
 
 **Labeling rule** (`src/feature_extraction/spatial_rules.py`)
-- [ ] Direction: `iou > 0.1` → overlap; else `|dx| ≥ |dy|` → left/right by the sign of dx; else above/below by the sign of dy
-- [ ] Distance: `d_norm = sqrt(dx² + dy²)`; `d_norm < 0.25` → near, else far
-- [ ] Look at ~10 real examples, tune the 0.25 threshold, and document the final value
+- [x] Direction: `iou > 0.1` **or** `cover > 0.5` → overlap; else `|dx| ≥ |dy|` → left/right by the sign of dx; else above/below by the sign of dy
+- [x] Distance: edge gap between the boxes ÷ average object size `sqrt(w·h)`; `< 0.5` → near, else far. (Center distance and an image-relative gap both called two soldiers on one bench "far".)
+- [x] Thresholds checked by eye on real pairs
+- [x] 8 tests in `tests/test_spatial.py` (brief's example, brief's 5-row table, person + car, distance, swap gives the inverse on 2,000 random pairs): `python -m tests.test_spatial`
 
 **Dataset (SET2)** (`src/feature_extraction/make_spatial_data.py`)
-- [ ] ~2,000 synthetic box pairs, at least 300 per direction class
-- [ ] YOLO boxes from ~100 real images; all pairs, ordered by x-center, auto-labeled
-- [ ] Save `data/spatial/set2.csv`: `Ax, Ay, Bx, By, dx, dy, wA, hA, wB, hB, iou, direction, distance, source`
-- [ ] Real test set: 40 real pairs, labels checked by eye → `data/spatial/test_real.csv` (never trained on)
+- [x] 2,000 synthetic box pairs: 400 per direction, near/far balanced (overlap is always near)
+- [x] Real pairs: YOLO on COCO128 + the 6 validation photos (134 images), at most 10 objects per image (person > car > tree, then largest), **both orders** → 1,422 pairs. Detections cached in `data/spatial/real_detections.json`
+- [x] Saved `data/spatial/set2.csv` (3,422 rows)
+- [x] Real test set (`make_spatial_testset.py`): 40 pairs from 27 images, 8 per direction, checked by hand → `data/spatial/test_real.csv`. 37 scored, 3 unsure (incl. pair_30: shadow detected as a person). The rule matched the human on 34/37 directions and 37/37 distances
 
 **Training** (`src/classification/train_spatial.py`)
-- [ ] Stratified 80/20 split
-- [ ] Random Forest (2-column y) vs SVM (`MultiOutputClassifier`); keep the better one
-- [ ] For each output: accuracy, per-class F1, confusion matrix PNG → `report/`
-- [ ] Accuracy on `test_real.csv`, reported separately
-- [ ] Save `models/spatial.pkl`
+- [x] test_real images held out entirely (only used for the final score)
+- [x] Model choice by **5-fold cross-validation grouped by image** (all pairs of one photo in the same fold), scored on real and synthetic pairs **separately**
+- [x] Random Forest vs SVM (StandardScaler + `MultiOutputClassifier`), mean macro-F1 over folds:
 
+  | | all pairs | **real pairs** | synthetic pairs |
+  |---|---|---|---|
+  | Random Forest | 0.926 ± 0.013 | **0.938 ± 0.019** | 0.925 ± 0.016 |
+  | SVM | 0.922 ± 0.010 | 0.771 ± 0.046 | 0.928 ± 0.007 |
+
+  → **Random Forest kept**: tied on synthetic data, clearly better on real photos. (A single split had picked SVM by 0.002; that was noise, and it hid the real-photo gap because 88% of the pairs are synthetic.)
+- [x] Cross-validated on real pairs: direction 99.6%, distance 88.7% accuracy
+- [x] Figures in `report/figures/`: `spatial_cm_direction.png`, `spatial_cm_distance.png` (real | synthetic side by side), `spatial_feature_importance.png` (dx 0.20, dy 0.18, cover 0.14, iou 0.14, centers ≈ 0.05 each, sizes ≈ 0.03 each)
+- [x] Hand-checked test set (37 pairs): **direction 84% (95% CI 69–92%), distance 89% (95% CI 75–96%)** vs the human labels (the rule itself: 92% / 100%). Errors: slight overlaps the human calls left/right (pairs 4, 6, 27, 33) and pairs close to the near/far border
+- [x] Saved `models/spatial.pkl` (Random Forest, retrained on all non-test pairs)
+- [x] `src/classification/spatial_model.py`: `predict_spatial(boxA, boxB, W, H)` → `(direction, distance)`; `spatial_relations()` gives A→B and B→A (inverse) from one prediction
+
+**Known limits (for the report)**
+- Labels come from a rule, so the model mostly learns the rule; the hand-checked set is the honest number
+- Only 2D: positions on screen, no depth. "Above" can mean "further away"
+- Only 274 real training pairs (33 images): the 27 hand-checked images are crowded ones and hold most real pairs, and the rest have few objects. Kept strict on purpose (no pair from a test image is trained on)
+- The test set is small (37 pairs), so its accuracy has a wide confidence interval (±~12 points)
+- Detector: `tree_conf = 0.03` gives some false trees on COCO (a signpost, a tree box over a person in pair_03); a shadow was detected as a person (pair_30). Matters for Phases 3–4, not for the spatial model (it only sees boxes)
 **Done when:** `spatial.pkl` exists and the accuracy on real data is written down.
 
 ---
@@ -238,3 +257,9 @@ the next phase until it holds.
 ## Later: creativity phase (after the mandatory work)
 
 - Ideas only, nothing required: a VLM baseline to compare against the semantic classifier, natural-language queries turned into SQL, a small UI.
+- **Depth (2D → 2.5D spatial model):** the spatial model is 2D only, as the brief defines it, so a car far behind a person whose boxes touch is "overlap, near". Idea:
+  1. Run a monocular depth model once per image (e.g. Depth Anything / MiDaS)
+  2. Take the median depth inside each box
+  3. Add one feature `dz` = depth(B) − depth(A) (relative depth, normalized per image)
+  4. Use it to fix near/far for hiding cases and to add "in front of" / "behind"
+  - Caveats for the report: depth is a guess with its own errors and there is no ground truth to check it; hand-check ~20 pairs, like the 2D test set

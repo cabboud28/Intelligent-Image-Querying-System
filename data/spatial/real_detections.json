@@ -1,0 +1,3897 @@
+[
+ {
+  "image": "data/coco128/images/train2017/000000000009.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000025.jpg",
+  "W": 640,
+  "H": 426,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     0,
+     627,
+     382
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     234,
+     192,
+     415
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000030.jpg",
+  "W": 640,
+  "H": 428,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000034.jpg",
+  "W": 640,
+  "H": 425,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000036.jpg",
+  "W": 481,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     173,
+     158,
+     462,
+     639
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     531,
+     237,
+     614
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000042.jpg",
+  "W": 640,
+  "H": 478,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000049.jpg",
+  "W": 381,
+  "H": 500,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     119,
+     380,
+     353
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     188,
+     209,
+     327
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     247,
+     209,
+     380,
+     355
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     267,
+     119,
+     380,
+     247
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     213,
+     182,
+     271,
+     260
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     280,
+     328,
+     295,
+     360
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     118,
+     338,
+     130,
+     368
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     188,
+     332,
+     198,
+     358
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000061.jpg",
+  "W": 640,
+  "H": 488,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     10,
+     7,
+     630,
+     317
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     265,
+     196,
+     310,
+     267
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000064.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     149,
+     0,
+     478,
+     549
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     305,
+     175,
+     430,
+     400
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     50,
+     392,
+     228,
+     525
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     157,
+     208,
+     253,
+     368
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     50,
+     303,
+     131,
+     359
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000071.jpg",
+  "W": 640,
+  "H": 426,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     516,
+     130,
+     640,
+     218
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     189,
+     145,
+     334,
+     196
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     151,
+     106,
+     185
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     249,
+     149,
+     334,
+     177
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     517,
+     168,
+     564,
+     215
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     191,
+     34,
+     254
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     119,
+     155,
+     162,
+     189
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     528,
+     149,
+     576,
+     162
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     492,
+     145,
+     525,
+     161
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     587,
+     230,
+     613,
+     245
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     617,
+     237,
+     640,
+     249
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000072.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     3,
+     1,
+     427,
+     638
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000073.jpg",
+  "W": 565,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000074.jpg",
+  "W": 640,
+  "H": 426,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     324,
+     96,
+     342,
+     151
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000077.jpg",
+  "W": 500,
+  "H": 375,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     47,
+     494,
+     184
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     4,
+     241,
+     185
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     367,
+     0,
+     499,
+     145
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     23,
+     165,
+     123,
+     335
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     214,
+     54,
+     319,
+     180
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     72,
+     168,
+     145
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     319,
+     54,
+     410,
+     149
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     140,
+     75,
+     237,
+     164
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     297,
+     93,
+     355,
+     141
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     286,
+     102,
+     306,
+     140
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000078.jpg",
+  "W": 612,
+  "H": 612,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000081.jpg",
+  "W": 640,
+  "H": 425,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000086.jpg",
+  "W": 512,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     0,
+     510,
+     342
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     148,
+     147,
+     275,
+     545
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000089.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000092.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000094.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     356,
+     276,
+     397,
+     310
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000109.jpg",
+  "W": 640,
+  "H": 416,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     48,
+     640,
+     99
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     103,
+     171,
+     157,
+     245
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     514,
+     270,
+     530,
+     308
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     588,
+     269,
+     601,
+     289
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000110.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     209,
+     4,
+     639,
+     474
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     129,
+     254,
+     413
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     0,
+     130,
+     171
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     252,
+     0,
+     379,
+     139
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     338,
+     0,
+     412,
+     93
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     225,
+     0,
+     276,
+     84
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     131,
+     0,
+     158,
+     57
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000113.jpg",
+  "W": 416,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     144,
+     53,
+     341,
+     417
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     3,
+     35,
+     159,
+     465
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     341,
+     95,
+     415,
+     436
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000127.jpg",
+  "W": 640,
+  "H": 481,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     149,
+     1,
+     265,
+     81
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     258,
+     0,
+     299,
+     55
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     62,
+     0,
+     101,
+     51
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     0,
+     23,
+     21
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000133.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000136.jpg",
+  "W": 500,
+  "H": 374,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     59,
+     66,
+     369
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     228,
+     53,
+     370
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000138.jpg",
+  "W": 640,
+  "H": 573,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000142.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000143.jpg",
+  "W": 600,
+  "H": 500,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     5,
+     2,
+     593,
+     500
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000144.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     9,
+     0,
+     640,
+     473
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000149.jpg",
+  "W": 640,
+  "H": 428,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     78,
+     226,
+     280,
+     331
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     242,
+     289,
+     288,
+     332
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     515,
+     293,
+     548,
+     327
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     609,
+     301,
+     636,
+     330
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     411,
+     299,
+     434,
+     316
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     386,
+     300,
+     410,
+     315
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000151.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     0,
+     474,
+     347
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000154.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000164.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000165.jpg",
+  "W": 640,
+  "H": 536,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     5,
+     25,
+     362,
+     529
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     242,
+     109,
+     632,
+     527
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000192.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     349,
+     255,
+     482,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     269,
+     180,
+     377,
+     418
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     436,
+     217,
+     516,
+     463
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     271,
+     38,
+     480
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000194.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000196.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000201.jpg",
+  "W": 640,
+  "H": 428,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     328,
+     0,
+     639,
+     398
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     4,
+     1,
+     355,
+     137
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     477,
+     0,
+     640,
+     210
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     472,
+     114,
+     595,
+     372
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     614,
+     193,
+     626,
+     213
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     588,
+     189,
+     597,
+     214
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000208.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     43,
+     201,
+     236,
+     479
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000241.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     115,
+     13,
+     330,
+     631
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     255,
+     207,
+     600
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     289,
+     261,
+     402,
+     531
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000247.jpg",
+  "W": 640,
+  "H": 424,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     57,
+     188,
+     138,
+     222
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000250.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000257.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     418,
+     245,
+     638,
+     334
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     81,
+     229,
+     240,
+     329
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     140,
+     345,
+     208,
+     479
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     295,
+     229,
+     364,
+     280
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     27,
+     263,
+     76,
+     322
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     236,
+     327,
+     265,
+     405
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     289,
+     336,
+     318,
+     413
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     309,
+     333,
+     337,
+     411
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     261,
+     330,
+     280,
+     396
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     77,
+     326,
+     100,
+     377
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     546,
+     328,
+     559,
+     368
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     584,
+     326,
+     597,
+     365
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     138,
+     328,
+     152,
+     364
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     469,
+     327,
+     480,
+     356
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000260.jpg",
+  "W": 500,
+  "H": 333,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     261,
+     139,
+     313,
+     310
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     239,
+     174,
+     271,
+     193
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000263.jpg",
+  "W": 591,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     3,
+     0,
+     586,
+     163
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000283.jpg",
+  "W": 428,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000294.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     23,
+     70,
+     389,
+     422
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000307.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     2,
+     0,
+     598,
+     63
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     478,
+     0,
+     640,
+     69
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     385,
+     49,
+     431,
+     65
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000308.jpg",
+  "W": 640,
+  "H": 426,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     377,
+     20,
+     558,
+     420
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     47,
+     183,
+     422
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     133,
+     29,
+     261,
+     425
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     55,
+     12,
+     150,
+     241
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     346,
+     72,
+     393,
+     241
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     111,
+     77,
+     146,
+     125
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000309.jpg",
+  "W": 600,
+  "H": 600,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000312.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     0,
+     639,
+     367
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     3,
+     0,
+     371,
+     240
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     467,
+     0,
+     639,
+     221
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     368,
+     103,
+     539,
+     288
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000315.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     141,
+     217,
+     208,
+     397
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     341,
+     139,
+     400,
+     340
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     484,
+     147,
+     542,
+     335
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000321.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000322.jpg",
+  "W": 640,
+  "H": 481,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     0,
+     631,
+     236
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     73,
+     104,
+     282,
+     387
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     1,
+     167,
+     312
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000326.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     154,
+     90,
+     501,
+     422
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000328.jpg",
+  "W": 640,
+  "H": 491,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     338,
+     68,
+     586,
+     483
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     201,
+     90,
+     401,
+     474
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     45,
+     66,
+     263,
+     409
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     578,
+     156,
+     636,
+     301
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000332.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000338.jpg",
+  "W": 640,
+  "H": 327,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     326,
+     143,
+     419,
+     325
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     440,
+     173,
+     498,
+     325
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000349.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     380,
+     0,
+     636,
+     251
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     438,
+     137,
+     547,
+     252
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     207,
+     128,
+     291,
+     168
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     253,
+     129,
+     285,
+     152
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000357.jpg",
+  "W": 640,
+  "H": 218,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     529,
+     134,
+     557,
+     186
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     268,
+     10,
+     299,
+     54
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     592,
+     154,
+     620,
+     201
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     73,
+     75,
+     94,
+     127
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     566,
+     160,
+     594,
+     198
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     207,
+     23,
+     232,
+     53
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     372,
+     25,
+     390,
+     52
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000359.jpg",
+  "W": 500,
+  "H": 332,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     0,
+     291,
+     126,
+     330
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     315,
+     189,
+     350,
+     230
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000360.jpg",
+  "W": 500,
+  "H": 375,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     97,
+     490,
+     302
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     263,
+     228,
+     499,
+     321
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     186,
+     172,
+     269,
+     240
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     239,
+     136,
+     314,
+     197
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000368.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     0,
+     479,
+     189
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     163,
+     107,
+     400,
+     367
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     160,
+     80,
+     210,
+     189
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     137,
+     142,
+     177,
+     231
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     268,
+     73,
+     308,
+     161
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     81,
+     137,
+     109,
+     202
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     152,
+     18,
+     234
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000370.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     77,
+     24,
+     478,
+     639
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000382.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     512,
+     362,
+     559,
+     446
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     493,
+     222,
+     530,
+     251
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000384.jpg",
+  "W": 446,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000387.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000389.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     139,
+     86,
+     516,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     260,
+     140,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     90,
+     251,
+     177,
+     467
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     466,
+     292,
+     564,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     569,
+     372,
+     639,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     601,
+     271,
+     639,
+     427
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     160,
+     284,
+     219,
+     334
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000394.jpg",
+  "W": 640,
+  "H": 611,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000395.jpg",
+  "W": 640,
+  "H": 580,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     114,
+     144,
+     553,
+     575
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     517,
+     204,
+     638,
+     576
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     212,
+     82,
+     475
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     80,
+     263,
+     157,
+     473
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     150,
+     235,
+     222,
+     402
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000397.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000400.jpg",
+  "W": 638,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000404.jpg",
+  "W": 426,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000415.jpg",
+  "W": 359,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     0,
+     254,
+     122,
+     558
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000419.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     0,
+     640,
+     239
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     451,
+     231,
+     587,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     126,
+     124,
+     173,
+     282
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000428.jpg",
+  "W": 640,
+  "H": 360,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     229,
+     30,
+     582,
+     356
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000431.jpg",
+  "W": 640,
+  "H": 389,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     154,
+     67,
+     313,
+     322
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000436.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     7,
+     7,
+     425,
+     639
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000438.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000443.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     481,
+     260,
+     639,
+     479
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000446.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     73,
+     120,
+     357,
+     638
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000450.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000459.jpg",
+  "W": 516,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     1,
+     80,
+     511,
+     637
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000471.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000472.jpg",
+  "W": 640,
+  "H": 226,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     48,
+     325,
+     120
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     78,
+     53,
+     119
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000474.jpg",
+  "W": 333,
+  "H": 500,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     18,
+     45,
+     326,
+     465
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000486.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000488.jpg",
+  "W": 640,
+  "H": 406,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     74,
+     640,
+     192
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     108,
+     244,
+     233,
+     355
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     181,
+     210,
+     282,
+     341
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     34,
+     211,
+     124,
+     358
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     569,
+     119,
+     639,
+     175
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     493,
+     119,
+     548,
+     175
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     331,
+     123,
+     385,
+     175
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     540,
+     102,
+     576,
+     174
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     545,
+     214,
+     590,
+     266
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000490.jpg",
+  "W": 500,
+  "H": 495,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000491.jpg",
+  "W": 500,
+  "H": 313,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000502.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000508.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     164,
+     434,
+     331
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     15,
+     222,
+     639,
+     330
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     386,
+     259,
+     538,
+     318
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     239,
+     240,
+     343,
+     314
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     84,
+     263,
+     159,
+     319
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     160,
+     255,
+     223,
+     312
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     213,
+     38,
+     305
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     527,
+     261,
+     579,
+     322
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     472,
+     247,
+     509,
+     322
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     119,
+     268,
+     140,
+     304
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     208,
+     275,
+     227,
+     295
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000510.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     257,
+     127,
+     407,
+     429
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000514.jpg",
+  "W": 360,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000520.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     115,
+     286,
+     147,
+     311
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     242,
+     309,
+     255,
+     341
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000529.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     104,
+     77,
+     335,
+     470
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     351,
+     403,
+     426,
+     439
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000531.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     137,
+     399,
+     207,
+     479
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     262,
+     249,
+     300,
+     338
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     85,
+     255,
+     121,
+     321
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     6,
+     253,
+     28,
+     294
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     447,
+     247,
+     460,
+     282
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     504,
+     247,
+     518,
+     278
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     249,
+     255,
+     264,
+     279
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     216,
+     253,
+     226,
+     278
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000532.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     2,
+     0,
+     639,
+     222
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     242,
+     18,
+     345,
+     152
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     266,
+     235,
+     313,
+     391
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     122,
+     252,
+     173,
+     369
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000536.jpg",
+  "W": 448,
+  "H": 336,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     290,
+     132,
+     447,
+     335
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     172,
+     80,
+     276,
+     335
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     86,
+     64,
+     181,
+     335
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000540.jpg",
+  "W": 640,
+  "H": 425,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000542.jpg",
+  "W": 640,
+  "H": 484,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     225,
+     192,
+     291,
+     374
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     147,
+     210,
+     196,
+     373
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     180,
+     208,
+     229,
+     349
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     453,
+     194,
+     492,
+     352
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     317,
+     210,
+     358,
+     344
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     353,
+     213,
+     394,
+     339
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     277,
+     206,
+     308,
+     346
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000544.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     249,
+     241,
+     363,
+     407
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     23,
+     270,
+     126,
+     411
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     107,
+     302,
+     236,
+     408
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     23,
+     237,
+     63,
+     296
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     146,
+     193,
+     179,
+     239
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     193,
+     210,
+     226,
+     238
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000560.jpg",
+  "W": 460,
+  "H": 312,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000562.jpg",
+  "W": 423,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000564.jpg",
+  "W": 520,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     236,
+     335,
+     382,
+     609
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     454,
+     203,
+     520,
+     291
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000569.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     86,
+     271,
+     170,
+     415
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000572.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     139,
+     61,
+     286,
+     609
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     70,
+     251,
+     206,
+     598
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000575.jpg",
+  "W": 640,
+  "H": 513,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000581.jpg",
+  "W": 473,
+  "H": 500,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000584.jpg",
+  "W": 640,
+  "H": 426,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000589.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     153,
+     392,
+     273
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     348,
+     190,
+     493,
+     364
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     33,
+     154,
+     98,
+     193
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000590.jpg",
+  "W": 409,
+  "H": 500,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000595.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     3,
+     628,
+     256
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     1,
+     153,
+     117
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000597.jpg",
+  "W": 640,
+  "H": 248,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     364,
+     64,
+     637,
+     151
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     56,
+     131,
+     129
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     182,
+     95,
+     304,
+     164
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     295,
+     115,
+     337,
+     147
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     339,
+     119,
+     386,
+     145
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     607,
+     93,
+     639,
+     109
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000599.jpg",
+  "W": 640,
+  "H": 407,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000605.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000612.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000620.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000623.jpg",
+  "W": 375,
+  "H": 500,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     161,
+     1,
+     347,
+     495
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000625.jpg",
+  "W": 640,
+  "H": 446,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     3,
+     0,
+     639,
+     238
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     276,
+     151,
+     370,
+     423
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     405,
+     207,
+     522,
+     417
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     186,
+     233,
+     277,
+     419
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000626.jpg",
+  "W": 640,
+  "H": 480,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000629.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     409,
+     0,
+     640,
+     395
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000634.jpg",
+  "W": 427,
+  "H": 640,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     57,
+     267,
+     349,
+     483
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     329,
+     0,
+     425,
+     113
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     79,
+     38,
+     104,
+     65
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     149,
+     17,
+     167,
+     45
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     177,
+     16,
+     197,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000636.jpg",
+  "W": 480,
+  "H": 640,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000641.jpg",
+  "W": 640,
+  "H": 428,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     191,
+     0,
+     614,
+     259
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     0,
+     214,
+     252
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     202,
+     0,
+     405,
+     102
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000643.jpg",
+  "W": 500,
+  "H": 375,
+  "objects": []
+ },
+ {
+  "image": "data/coco128/images/train2017/000000000650.jpg",
+  "W": 640,
+  "H": 427,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     12,
+     277,
+     638,
+     422
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 1.jpg",
+  "W": 739,
+  "H": 415,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     75,
+     0,
+     739,
+     324
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     74,
+     196,
+     565,
+     411
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     387,
+     103,
+     601,
+     412
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     1,
+     182,
+     278
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     650,
+     280,
+     720,
+     334
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 2.jpg",
+  "W": 2048,
+  "H": 1536,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     1061,
+     503,
+     1940,
+     1012
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     543,
+     147,
+     1388,
+     645
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     183,
+     560,
+     1006,
+     1037
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     0,
+     219,
+     567,
+     607
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     456,
+     394,
+     679,
+     555
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     1050,
+     528,
+     1320,
+     635
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     1925,
+     462,
+     2046,
+     579
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     935,
+     529,
+     1006,
+     588
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 3.jpg",
+  "W": 740,
+  "H": 494,
+  "objects": [
+   {
+    "label": "person",
+    "bbox": [
+     342,
+     20,
+     740,
+     487
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     51,
+     63,
+     422,
+     487
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 4.jpg",
+  "W": 800,
+  "H": 534,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     0,
+     141,
+     645,
+     400
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     36,
+     27,
+     220,
+     497
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     194,
+     37,
+     346,
+     482
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 5.jpg",
+  "W": 554,
+  "H": 554,
+  "objects": [
+   {
+    "label": "car",
+    "bbox": [
+     0,
+     216,
+     269,
+     507
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     380,
+     166,
+     553,
+     486
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     321,
+     162,
+     397,
+     425
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     195,
+     175,
+     286,
+     326
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     94,
+     173,
+     217,
+     249
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     269,
+     283,
+     313,
+     422
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     12,
+     155,
+     102,
+     215
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     177,
+     154,
+     250,
+     207
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     105,
+     143,
+     167,
+     190
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     479,
+     140,
+     553,
+     176
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     339,
+     126,
+     397,
+     170
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     413,
+     118,
+     469,
+     161
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     194,
+     140,
+     256,
+     176
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     217,
+     126,
+     264,
+     168
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     319,
+     110,
+     361,
+     153
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     137,
+     123,
+     184,
+     160
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     384,
+     105,
+     424,
+     137
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     0,
+     178,
+     31,
+     214
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     161,
+     115,
+     197,
+     145
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     362,
+     100,
+     395,
+     127
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     192,
+     95,
+     221,
+     120
+    ]
+   }
+  ]
+ },
+ {
+  "image": "data/validation/images/test 6.jpg",
+  "W": 500,
+  "H": 750,
+  "objects": [
+   {
+    "label": "tree",
+    "bbox": [
+     40,
+     23,
+     500,
+     568
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     2,
+     0,
+     151,
+     526
+    ]
+   },
+   {
+    "label": "car",
+    "bbox": [
+     90,
+     562,
+     428,
+     717
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     1,
+     190,
+     110,
+     546
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     3,
+     4,
+     143,
+     235
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     243,
+     262,
+     335,
+     546
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     383,
+     282,
+     469,
+     548
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     110,
+     279,
+     192,
+     555
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     300,
+     330,
+     372,
+     548
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     437,
+     29,
+     499,
+     226
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     201,
+     320,
+     258,
+     523
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     153,
+     367,
+     214,
+     555
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     428,
+     370,
+     494,
+     538
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     17,
+     356,
+     70,
+     541
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     472,
+     267,
+     499,
+     541
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     384,
+     407,
+     432,
+     551
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     449,
+     409,
+     499,
+     546
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     184,
+     499,
+     231,
+     627
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     307,
+     420,
+     352,
+     546
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     17,
+     437,
+     63,
+     541
+    ]
+   },
+   {
+    "label": "person",
+    "bbox": [
+     225,
+     501,
+     265,
+     610
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     351,
+     435,
+     379,
+     553
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     261,
+     418,
+     285,
+     520
+    ]
+   },
+   {
+    "label": "tree",
+    "bbox": [
+     228,
+     445,
+     256,
+     513
+    ]
+   }
+  ]
+ }
+]

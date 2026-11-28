@@ -30,7 +30,7 @@ YOLO weights (`yolov8n.pt`, `yolov8n-oiv7.pt`) download automatically on first u
 Run from the project root, as modules:
 
 ```powershell
-python tests\check_installs.py
+python -m tests.test_installs
 python -m src.detection.yolo_detector "data\validation\images\<image>.png"
 python -m src.detection.yolo_detector "data\validation\images\<image>.png" --tree-conf 0.05
 python -m src.pose_estimation.pose "data\validation\images\<image>.png"
@@ -38,12 +38,34 @@ python -m src.pose_estimation.pose "data\validation\images\<image>.png"
 
 Annotated results are saved to `outputs/`.
 
+## Spatial model (Phase 1)
+
+```powershell
+python -m tests.test_spatial                             # 8 tests for the features and the labeling rule
+python -m src.feature_extraction.make_spatial_data       # builds data\spatial\set2.csv (add --redetect to re-run YOLO)
+python -m src.feature_extraction.make_spatial_testset    # 40 pairs to check by hand (won't overwrite without --force)
+python -m src.classification.train_spatial               # RF vs SVM, saves models\spatial.pkl + report\figures
+python -m src.classification.spatial_model               # quick prediction demo
+```
+
+Use it with `predict_spatial(boxA, boxB, W, H)` from `src/classification/spatial_model.py`.
+Result: Random Forest (chosen over SVM by 5-fold cross-validation grouped by image,
+real-pair F1 0.94 vs 0.77); 84% direction and 89% distance on 37 hand-checked real pairs.
+
 ## Design decisions
 
 - **Semantic classes (5):** no_interaction, handshake, high_five, hug, holding_hands.
   The brief lists "no interaction" twice (0 and 5); they are merged.
 - **Spatial model:** one classifier with two outputs, `direction`
   (overlap / left / right / above / below) and `distance` (near / far).
+- **Spatial labels (rule used to build SET2):** overlap if IoU > 0.1 or
+  cover > 0.5 (cover = intersection ÷ smaller box; catches a person standing
+  in front of a car, IoU ≈ 0.08); otherwise the dominant axis gives
+  left/right/above/below. Near if the gap between the boxes is less than half
+  the average object size `sqrt(w·h)`, else far. Every real pair is used in
+  both orders so "right" and "below" appear in training.
+- **Object priority:** person > car > tree, then largest first, when an image
+  has more than 10 objects.
 - **Δ convention (as in the brief):** Δx = Bx − Ax, Δy = By − Ay.
   Δx > 0 → A is left of B; Δy > 0 → A is above B (image y grows downward).
 - **Detection (hybrid):** COCO weights (`yolov8n.pt`, conf ≥ 0.4) find people

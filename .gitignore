@@ -30,3 +30,6 @@ Thumbs.db
 
 # MediaPipe task models
 models/*.task
+
+# Downloaded datasets
+data/coco128/
