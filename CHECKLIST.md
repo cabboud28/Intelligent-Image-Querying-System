@@ -12,13 +12,13 @@ the next phase until it holds.
 |---|---|
 | Decisions | ✅ Fixed |
 | 0. Setup | ✅ Done, tested on 6 real photos, committed and pushed |
-| 1. Spatial model | 🟡 Done on branch `feature/spatial-model`; only the commit is left (yours) |
-| 2. Semantic model | ⬜ Not started (start collecting SET1 images now) |
+| 1. Spatial model | ✅ Done, committed and pushed (f87a4d8) |
+| 2. Semantic model | ✅ Done: Random Forest, 82.1% accuracy (5-fold CV, 503 photos); only the commit is left (yours) |
 | 3. Validation | ⬜ Not started |
 | 4. Database and queries | ⬜ Not started |
 | 5. Evaluation, report, demo | ⬜ Not started |
 
-**Next up:** commit Phase 1 → Phase 2 (collect SET1 images, holding_hands first).
+**Next up:** commit Phase 2 → Phase 3 (validation on SET3).
 
 **What exists now:**
 - `src/detection/yolo_detector.py`: hybrid detector (`YOLODetector().detect(img)` → list of `{label, class_name, confidence, bbox}`)
@@ -32,10 +32,11 @@ the next phase until it holds.
 - [x] **Semantic classes (5):** `no_interaction`, `handshake`, `high_five`, `hug`, `holding_hands` (the brief's labels 0 and 5 are merged)
 - [x] **Spatial model:** one Random Forest with two outputs (chosen over SVM by grouped cross-validation on real pairs): `direction` ∈ {overlap, left, right, above, below} and `distance` ∈ {near, far}
 - [x] **Spatial pair order:** no fixed order. Training uses every pair in BOTH orders (otherwise "right" never occurs); at query time one prediction gives A→B and B→A is its inverse
-- [x] **Semantic pair order:** person 1 = left person, person 2 = right person
+- [x] **Semantic pair order:** person 1 = left person, person 2 = right person (data augmentation = mirroring the photo, which keeps this order)
 - [x] **Δ convention:** Δx = Bx − Ax, Δy = By − Ay. Δx > 0 → A left of B; Δy > 0 → A above B
 - [x] **Object priority:** person > car > tree, then the largest first, when an image has more objects than the cap (10)
 - [x] **Pose API:** MediaPipe 1.2.3 Tasks API (`PoseLandmarker`), because `mp.solutions` was removed
+- [x] **Pose fallback for overlapping people:** YOLO-pose (`yolov8n-pose.pt`, Ultralytics, 6.5 MB) when MediaPipe gives no valid pair. On 34 clear hug photos MediaPipe separated 0 pairs (one merged box, or the same body in both crops); YOLO-pose ~11. Fallback pairs must overlap (box IoU ≥ 0.12): non-overlapping fallback pairs were almost always a hugger + bystander. MediaPipe stays the main path; `pose_source` in features.csv records which one was used, in training and at prediction time
 - [x] **Detection (hybrid):** COCO (`yolov8n.pt`, conf ≥ 0.4) for person + car, Open Images (`yolov8n-oiv7.pt`) for tree only, with `tree_conf = 0.03`. Open Images found people poorly (0.21–0.35) and scores trees 0.03–0.08 even when the box is right; the larger s/m models were no better
 - [x] `tree_conf = 0.03` confirmed on 6 photos: "Tree" scored 0.03–0.29 on real trees, while photos with no trees peaked at 0.017 (no false trees)
 - [x] Open Images also has a separate **"Palm tree"** class (0.40–0.55); it now counts as `tree`
@@ -128,41 +129,62 @@ the next phase until it holds.
 ## Phase 2: Semantic model (the main effort)
 
 **Dataset (SET1)**: start now, it's the bottleneck
-- [ ] handshake: 60–100 images (TV Human Interactions, UT-Interaction, web)
-- [ ] high_five: 60–100 images (TV Human Interactions, web)
-- [ ] hug: 60–100 images (TV Human Interactions, UT-Interaction, web)
-- [ ] holding_hands: 60–100 images (web, your own photos; no standard dataset)
-- [ ] no_interaction: 60–100 images, including people standing close but not interacting
+- [x] handshake: **100** after the visual check (HII; 5 rescued by the YOLO-pose fallback)
+- [x] high_five: **94** after the visual check (HII; 10 rescued by the YOLO-pose fallback)
+- [x] hug: **121** after the visual check (HII + 34 own web photos via `add_own_photos.py`; 85 of them through the YOLO-pose fallback). Before the fallback only 36 survived: most hugs were one merged box or the same body twice
+- [x] Visual check (2026-11-29/30) of every kept photo: the user removed 100, Claude removed 244 more (wrong pair / bystander, broken skeleton, close-up, rotated photo, drawing, duplicate, not the class). Rejected photos are moved (not deleted) to `data/semantic/rejected/<class>/` and logged with the reason in `data/semantic/rejected.csv`; `import_images` never re-imports them
+- [x] holding_hands: **88** after the visual check: 15 Open Images V6 (only 30 `holding_hands` images exist; CC BY 2.0) + 10 COCO 2017 (captions; `select_coco_captions.py`) + 28 web photos (`add_own_photos.py`; watermarked stock previews: train only, don't show in the report) + 35 Wikimedia Commons (`download_commons.py`, categories "Walking with holding hands", "Men and women holding hands", "Adults and children holding hands"; CC BY / CC BY-SA / public domain, author + license logged in imported.csv; 250 downloaded, 138 extracted, 103 rejected: wrong pair, human chains, paintings, close-ups of hands, nudity)
+- [x] no_interaction: **100** after the visual check, from PASCAL VOC 2012 (action task): photos with exactly 2 annotated persons, each with their own action label (not "other"), both >= 35% of the image height (`select_voc_no_interaction.py`; 296 candidates, 200 copied, 137 extracted). Rejected 37: 15 were actually interactions (holding hands, riding together, body contact in sports) and 22 crowds or broken skeletons. Cite Everingham et al., VOC2012; images under the Flickr terms. Raw download (MD5 checked) kept outside OneDrive in `C:/Users/Lenovo/datasets/voc2012`
+- [x] Datasets checked (2026-11-28):
+  - **No-interaction search (2026-11-30):** TV Human Interactions (Oxford; has a no-interaction class) is withdrawn by its owners for a personal-data review, so not used; HICO's no-interaction is person-object; Stanford 40 is mostly single-person and non-commercial; VOC 2012 chosen
+  - **HII** (Li et al., Zenodo 832380): handshake / highfive / hug / kiss, 3,204 web images; labels checked on 24 random images per class: handshake clean, high five noisier (group high fives, one game render), hug correct but many tight close-ups. **CC BY 4.0**: cite "Attention Transfer from Web Images for Video Recognition", ACM MM 2017. Raw download kept outside OneDrive in `C:\Users\Lenovo\datasets\hii` (MD5 checked)
+  - **PASCAL VOC 2012**: single-person actions only, no interactions; usable only as a no_interaction source (2 GB, Flickr terms)
+  - **HIIv2** (Tanisik et al., 2021): 10 classes incl. handshaking, high five, hugging, talking; no license stated; download via tinyurl
+- [x] `src/feature_extraction/import_images.py`: copies a random sample per class into our folders, names files `<dataset>_<class>_<split>-<name>` (each web photo its own source), skips near-duplicates, logs origins in `data/semantic/imported.csv`
 - [ ] Check the license and availability of every dataset you use
 - [ ] At most 3–5 frames per video, spread apart in time
 - [ ] Vary distance, camera angle, lighting and background
 - [ ] Remove blurry, tiny or heavily occluded images, and images with 3+ prominent people
-- [ ] `data/semantic/labels.csv`: `ImagePath, SRel, source` (`source` = video ID or photo set)
+- [x] Folders `data/semantic/images/<class>/` (the folder is the label, no CSV to edit by hand)
+- [x] File naming: `source__anything.jpg` (frames of one video share the source prefix); a file without `__` is its own source
 
 **Feature extraction** (`src/feature_extraction/features.py → semantic_features`, `extract_semantic.py`)
-- [ ] YOLO keeps the 2 largest people; skip and log if fewer than 2
-- [ ] Sort the two people left to right
-- [ ] Pose on each; skip and log if a needed keypoint has visibility < 0.5
-- [ ] The brief's 6 features, using `avg_h = (h1 + h2) / 2`:
-  - [ ] `wrist_dist` = minimum of the 4 wrist pairs / `avg_h`
-  - [ ] `p1_l_angle`, `p1_r_angle`, `p2_l_angle`, `p2_r_angle` = angle(shoulder, elbow, wrist)
-  - [ ] `body_dist` = distance between bbox centers / `avg_h`
-- [ ] 2 extra features:
-  - [ ] `box_iou` = IoU of the two person boxes (hug)
-  - [ ] `wrist_height` = (closest-wrists y − shoulder y) / `avg_h` (high-five vs handshake vs holding hands)
+- [x] People found with `detect_people()`: conf 0.25 and NMS IoU 0.9 instead of 0.4 / 0.7, because the default dropped the second person in hugs (it recovered 41 of 82 such hug photos). The main detector is unchanged
+- [x] Pair = largest person + the **nearest** person at least half as tall (the 2nd largest was often a bystander)
+- [x] If MediaPipe gives no valid pair (fewer than 2 boxes, no pose, or both crops give the same skeleton: mean keypoint distance < 0.15 × height), YOLO-pose is tried with the same pair rules (`find_pair`). Tested and dropped: MediaPipe with `num_poses=2` on one crop around both (0 of 34 hugs separated)
+- [x] No fallback to a farther person unless the partner box is a duplicate of the main box (IoU > 0.8): the fallback mostly picked bystanders. Skip and log if no valid pair
+- [x] Tested and dropped: an automatic "hips inside the photo" close-up filter. Hip overshoot was 0–0.96 × height on approved photos and 0.20–1.57 on close-ups, so no threshold separated them; the visual check handles close-ups
+- [ ] Known limit: tight hugs often still give ONE person even with YOLO-pose (about 2 in 3 of the 34 test hugs). Report caveat: most hug rows come from YOLO-pose and most others from MediaPipe, so the model could partly learn the pose tool; the same routing is used at prediction time
+- [x] Sort the two people left to right (person 1 = left)
+- [x] Pose on each; skip and log if MediaPipe finds no pose
+- [x] **Changed:** low-visibility keypoints are NOT skipped. Hidden wrists are typical for hugs (hands behind the back), so skipping them would empty the hug class. MediaPipe still estimates their position; the lowest arm visibility is saved as `arm_vis` (not a feature) and logged
+- [x] The brief's 6 features, using `avg_h = (h1 + h2) / 2`:
+  - [x] `wrist_dist` = minimum of the 4 wrist pairs / `avg_h`
+  - [x] `p1_l_angle`, `p1_r_angle`, `p2_l_angle`, `p2_r_angle` = angle(shoulder, elbow, wrist)
+  - [x] `body_dist` = distance between bbox centers / `avg_h`
+- [x] 2 extra features:
+  - [x] `box_iou` = IoU of the two person boxes (hug)
+  - [x] `wrist_height` = (closest-wrists y − shoulders y) / `avg_h`; negative = above the shoulders (high five)
 - [ ] Optional, only if needed: `elbow_dist`
-- [ ] Save `data/semantic/features.csv`, so YOLO + MediaPipe run only once
-- [ ] Log: total images, skipped (fewer than 2 people / missing keypoints), final count per class
-- [ ] Visual check: 5 images per class with both skeletons drawn, especially hugs
+- [x] 6 tests in `tests/test_semantic.py` (angles, order of the people, scale, handshake values, high five, mirror = flipped image): `python -m tests.test_semantic`
+- [x] Saves `data/semantic/features.csv` (`ImagePath, SRel, source`, 8 features, `arm_vis, n_people, box1, box2`) and `skipped.csv` with reasons; incremental, so new photos can be added and the script re-run
+- [x] Check image per photo in `outputs/semantic_check/<class>/` (person 1 green, person 2 orange, features written on top)
+- [x] Tested on the validation photos: test 3, 4 and 6 give 2 skeletons on the right people (test 4 handshake: wrist_dist 0.08, wrists just below the shoulders); test 1, 2 and 5 skipped correctly (fewer than 2 usable people)
+- [x] Log on SET1, after the visual check: kept 503 (handshake 100, high_five 94, hug 121, no_interaction 100, holding_hands 88); 396 via MediaPipe, 107 via YOLO-pose (85 of them hugs); the skip reasons are printed by `extract_semantic`
+- [x] Visual check of every kept photo of handshake, high_five and hug (see the dataset section above)
 
 **Training** (`src/classification/train_semantic.py`)
-- [ ] `GroupShuffleSplit` 80/20 with groups = `source`
-- [ ] Augment the training set only: swap person 1 and person 2 (same label)
-- [ ] Random Forest vs SVC (with `StandardScaler`); keep the better one
-- [ ] Accuracy, per-class F1, confusion matrix PNG
-- [ ] Read the confusion matrix; if a class stays below ~0.5 F1 after one round of fixes, merge or drop it and document why
-- [ ] Random Forest feature importances (figure for the report)
-- [ ] Save `models/semantic.pkl`
+- [x] 5-fold cross-validation, stratified by class and grouped by `source` (StratifiedGroupKFold)
+- [x] Augment the training folds only: mirror the photo (`mirror_semantic`: person 1 ↔ person 2 and each person's left ↔ right arm, same label). A plain swap would put the right person first, which never happens at prediction time
+- [x] Class weights ("balanced") in both models (classes 88–121)
+- [x] Random Forest vs SVM (RBF, `StandardScaler`): RF macro-F1 0.816 ± 0.008, SVM 0.771 ± 0.044 → **Random Forest kept**
+- [x] Cross-validated: **accuracy 82.1%, macro-F1 0.817**; per class F1: high_five 0.875, hug 0.878, no_interaction 0.794, handshake 0.780, holding_hands 0.757
+- [x] Confusion matrix → `report/figures/semantic_confusion.png`
+- [x] One round of fixes after reading it: first run (8 features) was 80.7% / macro-F1 0.801, with 21 holding_hands predicted as handshake. Added 2 features: `same_hand` (closest wrists same side = handshake; holding_hands 80/88 opposite sides, handshake 70/100 same side) and `shoulder_width` (facing each other vs side by side; weak). holding_hands F1 0.717 → 0.757, fold spread 0.041 → 0.008. Every class stays well above 0.5, nothing merged or dropped
+- [x] Pose-source check: `pose_source` alone predicts the class at only 36% (largest class 24%); hug recall is 81% on MediaPipe hugs and 93% on YOLO-pose hugs, so the model recognises hugs from the pose, not from the tool. Caveat: 32% of the 22 non-hug YOLO-pose rows are predicted hug (overlapping bodies look hug-like)
+- [x] Feature importances → `report/figures/semantic_feature_importance.png` (wrist_height 0.23, box_iou 0.21, wrist_dist 0.14, body_dist 0.11, same_hand 0.06, the 4 elbow angles 0.04–0.06 each, shoulder_width 0.04)
+- [x] Saved `models/semantic.pkl` (Random Forest, retrained on all 503 photos + mirrors)
+- [x] `src/classification/semantic_model.py`: `predict_semantic(kp_a, box_a, kp_b, box_b)` → (label, confidence, probabilities); `predict_image(path)` runs the same pair-finding pipeline as training. Validation photo test 4 (handshake) → handshake 85%
 
 **Done when:** `semantic.pkl` exists, the confusion matrix is saved, and the skip counts are logged.
 

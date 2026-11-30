@@ -57,6 +57,59 @@ def _get_landmarker():
     return _landmarker
 
 
+def _padded_crop(img_bgr, box, pad):
+    H, W = img_bgr.shape[:2]
+    x1, y1, x2, y2 = box
+    bw, bh = x2 - x1, y2 - y1
+    cx1, cy1 = max(0, int(x1 - pad * bw)), max(0, int(y1 - pad * bh))
+    cx2, cy2 = min(W, int(x2 + pad * bw)), min(H, int(y2 + pad * bh))
+    return img_bgr[cy1:cy2, cx1:cx2], (cx1, cy1, cx2, cy2)
+
+
+def _to_keypoints(landmarks, crop_box):
+    cx1, cy1, cx2, cy2 = crop_box
+    cw, ch = cx2 - cx1, cy2 - cy1
+    keypoints = {}
+    for name, idx in KEYPOINTS.items():
+        lm = landmarks[idx]
+        vis = lm.visibility if lm.visibility is not None else 0.0
+        keypoints[name] = (cx1 + lm.x * cw, cy1 + lm.y * ch, vis)
+    return keypoints
+
+
+# ---------------------------------------------------------------------------
+# Fallback for overlapping people: YOLO-pose (yolov8n-pose.pt, COCO keypoints).
+# MediaPipe finds one person per crop and cannot split two bodies pressed
+# together (a hug: 0 of 34 test photos). YOLO-pose detects every person and
+# their skeleton in one pass and separated about a third of them.
+# ---------------------------------------------------------------------------
+YOLO_POSE_WEIGHTS = "yolov8n-pose.pt"   # downloaded by ultralytics on first use (gitignored)
+COCO_KEYPOINTS = {"nose": 0, "l_shoulder": 5, "r_shoulder": 6, "l_elbow": 7, "r_elbow": 8,
+                  "l_wrist": 9, "r_wrist": 10, "l_hip": 11, "r_hip": 12}
+_yolo_pose = None
+
+
+def yolo_pose_people(img_bgr, conf=0.25, nms_iou=0.9):
+    """
+    Every person YOLO-pose finds: [(box, keypoints)], box = (x1, y1, x2, y2),
+    keypoints = {name: (x, y, confidence)} with the same names as estimate_pose.
+    NMS IoU 0.9 keeps both boxes of two overlapping people.
+    """
+    global _yolo_pose
+    if _yolo_pose is None:
+        from ultralytics import YOLO
+        _yolo_pose = YOLO(YOLO_POSE_WEIGHTS)
+    result = _yolo_pose.predict(img_bgr, conf=conf, iou=nms_iou, verbose=False)[0]
+    if result.keypoints is None:
+        return []
+    people = []
+    for box, kps in zip(result.boxes.xyxy.cpu().numpy(), result.keypoints.data.cpu().numpy()):
+        keypoints = {n: (float(kps[i][0]), float(kps[i][1]), float(kps[i][2]))
+                     for n, i in COCO_KEYPOINTS.items()}
+        people.append((tuple(int(v) for v in box), keypoints))
+    return people
+
+
 def estimate_pose(img_bgr, box, pad=0.10):
     """
     Run pose estimation on one person's bounding box.
@@ -69,36 +122,15 @@ def estimate_pose(img_bgr, box, pad=0.10):
     Returns {name: (x_px, y_px, visibility)} in full-image pixel coordinates,
     or None if MediaPipe finds no pose.
     """
-    H, W = img_bgr.shape[:2]
-    x1, y1, x2, y2 = box
-    bw, bh = x2 - x1, y2 - y1
-
-    # padded crop, clipped to the image borders
-    cx1 = max(0, int(x1 - pad * bw))
-    cy1 = max(0, int(y1 - pad * bh))
-    cx2 = min(W, int(x2 + pad * bw))
-    cy2 = min(H, int(y2 + pad * bh))
-    crop = img_bgr[cy1:cy2, cx1:cx2]
+    crop, crop_box = _padded_crop(img_bgr, box, pad)   # clipped to the image borders
     if crop.size == 0:
         return None
-
     rgb = np.ascontiguousarray(cv2.cvtColor(crop, cv2.COLOR_BGR2RGB))
-    mp_image = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)
-    result = _get_landmarker().detect(mp_image)
+    result = _get_landmarker().detect(mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb))
     if not result.pose_landmarks:
         return None
-
-    landmarks = result.pose_landmarks[0]
-    cw, ch = cx2 - cx1, cy2 - cy1
-    keypoints = {}
-    for name, idx in KEYPOINTS.items():
-        lm = landmarks[idx]
-        # landmarks are normalized to the CROP -> convert back to full-image pixels
-        x = cx1 + lm.x * cw
-        y = cy1 + lm.y * ch
-        vis = lm.visibility if lm.visibility is not None else 0.0
-        keypoints[name] = (x, y, vis)
-    return keypoints
+    # landmarks are normalized to the CROP -> convert back to full-image pixels
+    return _to_keypoints(result.pose_landmarks[0], crop_box)
 
 
 def draw_pose(img_bgr, keypoints, color=(0, 255, 0), min_vis=0.5):

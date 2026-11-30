@@ -52,6 +52,73 @@ Use it with `predict_spatial(boxA, boxB, W, H)` from `src/classification/spatial
 Result: Random Forest (chosen over SVM by 5-fold cross-validation grouped by image,
 real-pair F1 0.94 vs 0.77); 84% direction and 89% distance on 37 hand-checked real pairs.
 
+## Semantic model (Phase 2)
+
+```powershell
+python -m src.classification.train_semantic              # RF vs SVM, 5-fold CV grouped by source, saves models\semantic.pkl
+python -m src.classification.semantic_model "data\validation\images\test 4.jpg"
+```
+
+Result: Random Forest on 10 pose features, 82.1% accuracy / macro-F1 0.817
+(5-fold cross-validation, 503 checked photos). Use it with
+`predict_image(path)` or `predict_semantic(kp_a, box_a, kp_b, box_b)` from
+`src/classification/semantic_model.py`.
+
+### Building SET1
+
+Put the SET1 photos in one folder per class (the folder name is the label):
+`data/semantic/images/{handshake, high_five, hug, holding_hands, no_interaction}/`.
+Frames from the same video share a source prefix: `vid12__f1.jpg`, `vid12__f3.jpg`.
+
+```powershell
+python -m tests.test_semantic                            # 6 tests for the 10 pose features
+python -m src.feature_extraction.extract_semantic        # new photos -> data\semantic\features.csv + skipped.csv
+python -m src.feature_extraction.extract_semantic --demo "data\validation\images\test 4.jpg"
+```
+
+Importing an external dataset (one folder per class), e.g. HII
+(Li et al., Zenodo 832380, CC BY 4.0), extracted outside the project folder:
+
+```powershell
+python -m src.feature_extraction.import_images "C:\Users\<you>\datasets\hii\extracted" --map handshake=handshake highfive=high_five hug=hug --n 150 --prefix hii
+```
+
+no_interaction candidates from PASCAL VOC 2012 (2 people, each doing their
+own labelled action), extracted outside the project folder:
+
+```powershell
+python -m src.feature_extraction.select_voc_no_interaction "C:\Users\<you>\datasets\voc2012\extracted" --n 200
+```
+
+holding_hands candidates from COCO 2017 captions and Wikimedia Commons categories
+(free licenses; author and license are logged in `data/semantic/imported.csv`):
+
+```powershell
+python -m src.feature_extraction.select_coco_captions "C:\Users\<you>\datasets\coco" --phrase "holding hands" "hand in hand" --label holding_hands --min-captions 1
+python -m src.feature_extraction.download_commons holding_hands --categories "Walking with holding hands" "Men and women holding hands" "Adults and children holding hands" --n 150
+```
+
+Your own / web photos (any name; jpg, jfif, png, webp, avif): drop them in
+`data/semantic/incoming/<class>/` (one sub-folder per video or photo series), then
+
+```powershell
+python -m src.feature_extraction.add_own_photos hug
+```
+
+It converts them to JPG, names them `own_<class>_NNN.jpg`, skips duplicates and
+moves the originals to `data/semantic/incoming/_done/`.
+
+**Pose for overlapping people:** MediaPipe (one person per crop) cannot split
+two bodies pressed together, so when it gives no valid pair, YOLO-pose
+(`yolov8n-pose.pt`, downloaded automatically on first use) is tried. The
+`pose_source` column of `features.csv` records which one was used.
+
+To remove a bad photo, delete it from `data/semantic/images/<class>/` and run
+`extract_semantic` again: its row is dropped from `features.csv`.
+
+Check images with both skeletons are saved in `outputs/semantic_check/<class>/`.
+MediaPipe prints many `Sparsity tensors` warnings while loading; they are harmless.
+
 ## Design decisions
 
 - **Semantic classes (5):** no_interaction, handshake, high_five, hug, holding_hands.

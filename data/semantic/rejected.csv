@@ -1,0 +1,506 @@
+ImagePath,SRel,by,reason
+data/semantic/images/handshake/hii_handshake_test-120.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_test-134.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_test-328.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_test-476.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_test-70.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_test-769.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-103.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-109.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-135.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-169.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-250.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-286.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-43.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-483.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-496.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-538.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-542.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-589.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-645.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-746.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-814.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-818.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-819.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-90.jpg,handshake,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-135.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-173.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-182.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-500.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-618.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-670.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-698.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_test-81.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-103.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-112.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-140.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-191.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-356.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-397.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-416.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-452.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-482.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-541.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-63.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-66.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/high_five/hii_high_five_train-734.jpg,high_five,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-122.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-264.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-268.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-269.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-281.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-286.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-302.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-321.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-340.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-368.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-41.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-43.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-453.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-476.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-492.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-497.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-534.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-553.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-556.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-651.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-703.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-710.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-711.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-73.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-74.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-79.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_test-93.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-119.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-135.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-144.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-172.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-178.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-198.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-223.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-323.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-381.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-393.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-441.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-452.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-488.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-527.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-528.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-544.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-548.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-549.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-559.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-573.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-600.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-623.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-650.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-66.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-683.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-69.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-740.jpg,hug,user,removed in the user's visual check
+data/semantic/images/hug/hii_hug_train-743.jpg,hug,user,removed in the user's visual check
+data/semantic/images/handshake/hii_handshake_train-463.jpg,handshake,claude,not a handshake (hand clasp)
+data/semantic/images/handshake/hii_handshake_train-470.jpg,handshake,claude,not a handshake (holding an object)
+data/semantic/images/handshake/hii_handshake_train-689.jpg,handshake,claude,not a handshake (reaching)
+data/semantic/images/handshake/hii_handshake_train-7.jpg,handshake,claude,broken skeleton
+data/semantic/images/handshake/hii_handshake_train-780.jpg,handshake,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_test-115.jpg,high_five,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_test-335.jpg,high_five,claude,rotated photo
+data/semantic/images/high_five/hii_high_five_train-213.jpg,high_five,claude,not a high five (waving)
+data/semantic/images/high_five/hii_high_five_train-293.jpg,high_five,claude,"drawing, not a photo"
+data/semantic/images/high_five/hii_high_five_train-305.jpg,high_five,claude,"group scene, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-361.jpg,high_five,claude,rotated photo
+data/semantic/images/high_five/hii_high_five_train-388.jpg,high_five,claude,"group scene, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-402.jpg,high_five,claude,tilted photo
+data/semantic/images/high_five/hii_high_five_train-475.jpg,high_five,claude,"group scene, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-517.jpg,high_five,claude,"group scene, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-548.jpg,high_five,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_train-574.jpg,high_five,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_train-583.jpg,high_five,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_train-713.jpg,high_five,claude,duplicate of another photo (cropped)
+data/semantic/images/hug/hii_hug_test-561.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-101.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-14.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-156.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-265.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-4.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-426.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-451.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-48.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-513.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-530.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-560.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_train-617.jpg,hug,claude,"close-up, body not visible to the waist"
+data/semantic/images/hug/hii_hug_test-180.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-217.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-274.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-279.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-315.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-34.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-360.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-42.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-462.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-482.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-577.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-582.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-589.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-615.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-646.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-689.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-694.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_test-742.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-10.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-103.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-118.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-121.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-124.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-128.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-149.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-15.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-199.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-206.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-214.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-218.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-227.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-258.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-280.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-292.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-305.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-329.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-33.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-334.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-339.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-362.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-369.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-372.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-377.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-394.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-397.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-44.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-445.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-495.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-516.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-550.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-594.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-603.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-644.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-648.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-654.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-661.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-717.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-749.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-77.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-96.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/hug/hii_hug_train-98.jpg,hug,claude,wrong pair (bystander / merged box) or close-up
+data/semantic/images/handshake/hii_handshake_test-607.jpg,handshake,claude,broken skeleton
+data/semantic/images/handshake/hii_handshake_train-106.jpg,handshake,claude,wrong pair (handshake is between others)
+data/semantic/images/handshake/hii_handshake_train-209.jpg,handshake,claude,"crowded, wrong pair"
+data/semantic/images/handshake/hii_handshake_train-29.jpg,handshake,claude,broken skeleton
+data/semantic/images/handshake/hii_handshake_train-300.jpg,handshake,claude,broken skeleton
+data/semantic/images/handshake/hii_handshake_train-641.jpg,handshake,claude,wrong pair (handshake is between others)
+data/semantic/images/handshake/hii_handshake_train-754.jpg,handshake,claude,wrong pair (handshake is between others)
+data/semantic/images/handshake/hii_handshake_train-821.jpg,handshake,claude,"crowded, wrong pair"
+data/semantic/images/high_five/hii_high_five_test-111.jpg,high_five,claude,wrong pair
+data/semantic/images/high_five/hii_high_five_test-401.jpg,high_five,claude,wrong pair
+data/semantic/images/high_five/hii_high_five_train-109.jpg,high_five,claude,"crowd, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-217.jpg,high_five,claude,"tiny people, wrong pair"
+data/semantic/images/high_five/hii_high_five_train-39.jpg,high_five,claude,"crowd, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-445.jpg,high_five,claude,tiny and dark
+data/semantic/images/high_five/hii_high_five_train-507.jpg,high_five,claude,broken skeleton
+data/semantic/images/high_five/hii_high_five_train-581.jpg,high_five,claude,"team scene, pair unclear"
+data/semantic/images/high_five/hii_high_five_train-726.jpg,high_five,claude,"blurry, broken skeleton"
+data/semantic/images/hug/hii_hug_test-467.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-535.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-56.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-620.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-706.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-0.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-102.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-104.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-107.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-115.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-123.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-132.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-137.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-147.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-158.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-17.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-170.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-174.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-183.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-20.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-201.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-210.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-211.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-212.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-228.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-230.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-231.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-233.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-24.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-252.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-260.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-270.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-284.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-290.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-303.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-306.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-307.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-353.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-354.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-355.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-357.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-374.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-376.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-379.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-384.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-388.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-389.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-415.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-419.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-423.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-436.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-438.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-443.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-464.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-465.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-479.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-480.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-499.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-501.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-506.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-508.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-518.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-519.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-52.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-521.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-524.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-526.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-532.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-555.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-566.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-578.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-586.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-588.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-59.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-602.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-604.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-606.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-62.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-628.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-630.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-647.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-655.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-659.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-676.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-68.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-688.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-701.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-705.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-708.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-713.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-72.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-724.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-731.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-735.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-736.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-739.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-8.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_train-90.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/own_hug_018.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_test-426.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_test-635.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_train-25.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_train-347.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_train-429.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/handshake/hii_handshake_train-653.jpg,handshake,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_test-226.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_test-280.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_test-464.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_test-501.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-150.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-151.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-192.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-28.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-282.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-312.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-326.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-332.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-337.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-358.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-413.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-497.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-504.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-565.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-644.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-722.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-723.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/high_five/hii_high_five_train-75.jpg,high_five,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-166.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-200.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-202.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-235.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-38.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-410.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/hug/hii_hug_test-414.jpg,hug,claude,"YOLO-pose fallback: wrong pair, close-up or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2010_006659.jpg,no_interaction,claude,not no_interaction: riding together on one motorbike
+data/semantic/images/no_interaction/voc_no_interaction_2011_003628.jpg,no_interaction,claude,not no_interaction: riding together on one scooter
+data/semantic/images/no_interaction/voc_no_interaction_2011_003924.jpg,no_interaction,claude,not no_interaction: child on lap
+data/semantic/images/no_interaction/voc_no_interaction_2011_004829.jpg,no_interaction,claude,not no_interaction: leading a child by the hand
+data/semantic/images/no_interaction/voc_no_interaction_2011_005003.jpg,no_interaction,claude,not no_interaction: holding hands
+data/semantic/images/no_interaction/voc_no_interaction_2011_006199.jpg,no_interaction,claude,not no_interaction: holding hands
+data/semantic/images/no_interaction/voc_no_interaction_2011_006993.jpg,no_interaction,claude,"not no_interaction: reading together, touching"
+data/semantic/images/no_interaction/voc_no_interaction_2012_000993.jpg,no_interaction,claude,"not no_interaction: reading together, touching"
+data/semantic/images/no_interaction/voc_no_interaction_2012_001672.jpg,no_interaction,claude,not no_interaction: body contact (soccer)
+data/semantic/images/no_interaction/voc_no_interaction_2012_001692.jpg,no_interaction,claude,not no_interaction: body contact (basketball)
+data/semantic/images/no_interaction/voc_no_interaction_2012_001956.jpg,no_interaction,claude,not no_interaction: posing cheek to cheek
+data/semantic/images/no_interaction/voc_no_interaction_2012_002239.jpg,no_interaction,claude,not no_interaction: walking arm in arm?
+data/semantic/images/no_interaction/voc_no_interaction_2012_002655.jpg,no_interaction,claude,not no_interaction: body contact (basketball)
+data/semantic/images/no_interaction/voc_no_interaction_2012_003955.jpg,no_interaction,claude,"not no_interaction: walking close, possibly arm in arm"
+data/semantic/images/no_interaction/voc_no_interaction_2012_004248.jpg,no_interaction,claude,not no_interaction: holding hands
+data/semantic/images/no_interaction/voc_no_interaction_2010_006150.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2010_006643.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2010_006865.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_003465.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_003740.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_004486.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_004816.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_005189.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_005212.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_005276.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_006115.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_006263.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2011_006781.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_000089.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_001791.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_001819.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_002093.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_002521.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_002722.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_004066.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_004086.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/no_interaction/voc_no_interaction_2012_004276.jpg,no_interaction,claude,"wrong pair, crowd, tiny people or broken skeleton"
+data/semantic/images/holding_hands/oi_holding_hands_00043138b01e5bc1.jpg,holding_hands,claude,rotated photo
+data/semantic/images/holding_hands/oi_holding_hands_0005080de8a33baa.jpg,holding_hands,claude,"crowd, pair unclear"
+data/semantic/images/holding_hands/oi_holding_hands_0014fd078b954222.jpg,holding_hands,claude,actually a handshake
+data/semantic/images/holding_hands/oi_holding_hands_008fb3ebd2da670f.jpg,holding_hands,claude,"tiny people, pair unclear"
+data/semantic/images/holding_hands/oi_holding_hands_011576be14fd1751.jpg,holding_hands,claude,tiny people
+data/semantic/images/holding_hands/oi_holding_hands_013ed89e51da6c3a.jpg,holding_hands,claude,"child on lap, not holding hands"
+data/semantic/images/holding_hands/oi_holding_hands_1d0041aa90c415a8.jpg,holding_hands,claude,pair is two children not holding hands
+data/semantic/images/holding_hands/oi_holding_hands_3bf8aac47a8a7390.jpg,holding_hands,claude,"close-up of hands, bodies cut off"
+data/semantic/images/holding_hands/oi_holding_hands_a2c3975dd6ff8db7.jpg,holding_hands,claude,"close-up, bodies cut off"
+data/semantic/images/holding_hands/coco_holding_hands_11258.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_143125.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_183588.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_200149.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_234607.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_31734.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_320137.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_360771.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_429935.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_467300.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_479125.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/coco_holding_hands_559132.jpg,holding_hands,claude,"caption says holding hands but the photo doesn't show it clearly (hands hidden, other action, tiny or close-up)"
+data/semantic/images/holding_hands/commons_holding_hands_101326343.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_123397946.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_124527847.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_129111449.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_130827218.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_135531716.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_154052188.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_154052231.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_154052260.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_168382008.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_168784566.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_172947605.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_176888281.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_18655759.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_26557123.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_26585381.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_27189560.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_28063349.jpg,holding_hands,claude,nude
+data/semantic/images/holding_hands/commons_holding_hands_33430449.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_33550524.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_34592644.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_35138144.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_38842415.jpg,holding_hands,claude,human chain
+data/semantic/images/holding_hands/commons_holding_hands_38842651.jpg,holding_hands,claude,human chain
+data/semantic/images/holding_hands/commons_holding_hands_39396540.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_39434983.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_39437425.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_41701165.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_41701167.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_44075674.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_44562688.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_45021275.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_46901077.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_49890951.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_50985695.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_50985724.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_51410428.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_5389579.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_5422841.jpg,holding_hands,claude,nude
+data/semantic/images/holding_hands/commons_holding_hands_57433143.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_64851355.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65059100.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65124712.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65153161.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65272309.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65535953.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_65586673.jpg,holding_hands,claude,engraving
+data/semantic/images/holding_hands/commons_holding_hands_65836313.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66024467.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66304721.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66831951.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_67006969.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_69776810.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_73664161.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_73664238.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_78031255.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_7955752.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_80185011.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_84325149.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_85743368.jpg,holding_hands,claude,drawing
+data/semantic/images/holding_hands/commons_holding_hands_86008135.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_87140924.jpg,holding_hands,claude,painting
+data/semantic/images/holding_hands/commons_holding_hands_87571433.jpg,holding_hands,claude,human chain (stage bow)
+data/semantic/images/holding_hands/commons_holding_hands_87590889.jpg,holding_hands,claude,human chain (stage bow)
+data/semantic/images/holding_hands/commons_holding_hands_98426659.jpg,holding_hands,claude,painting
+data/semantic/images/holding_hands/commons_holding_hands_113257091.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_123283548.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_148147443.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_148916169.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_154374851.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_157535972.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_158495631.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_160223321.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_166656384.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_21107949.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_21665131.jpg,holding_hands,claude,nudity
+data/semantic/images/holding_hands/commons_holding_hands_21665177.jpg,holding_hands,claude,nudity
+data/semantic/images/holding_hands/commons_holding_hands_25137582.jpg,holding_hands,claude,round dance / chain
+data/semantic/images/holding_hands/commons_holding_hands_25649222.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_27202575.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_28051073.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_43104399.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_45065382.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_50985689.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_50985719.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_50985722.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_50985733.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_54183501.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_59694297.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_61707748.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_65124655.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66068938.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66142142.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66176218.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66318524.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_66912645.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_67127429.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_67302993.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_68607270.jpg,holding_hands,claude,human chain
+data/semantic/images/holding_hands/commons_holding_hands_75454437.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_8263559.jpg,holding_hands,claude,close-up of hands
+data/semantic/images/holding_hands/commons_holding_hands_86008103.jpg,holding_hands,claude,"no clear hand-holding between the paired people (wrong pair, crowd, tiny, or hands not visible)"
+data/semantic/images/holding_hands/commons_holding_hands_92119434.jpg,holding_hands,claude,painting

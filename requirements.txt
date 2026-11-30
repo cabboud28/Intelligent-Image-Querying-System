@@ -8,6 +8,7 @@ torchvision==0.29.2
 
 # Computer Vision
 opencv-python==4.11.0.86
+pillow==13.0.0            # add_own_photos.py: reads jfif / webp / avif and phone EXIF rotation
 mediapipe==1.2.3          # 1.x: Tasks API only (mp.solutions was removed)
 
 # Machine Learning
