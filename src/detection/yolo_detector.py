@@ -29,6 +29,10 @@ TREE_CLASSES = {"tree": "tree", "palm tree": "tree"}  # Open Images has a separa
 # as tall. The height test keeps a real car parked behind another one: its box
 # is inside the front car's box, but much shorter.
 DEDUP_LABELS = {"car", "tree"}
+
+# detect_people(): settings for pairs of interacting people (see its docstring)
+PAIR_PERSON_CONF = 0.25
+PAIR_NMS_IOU = 0.9
 CONTAIN_RATIO = 0.85
 HEIGHT_RATIO = 0.7
 
@@ -101,6 +105,25 @@ class YOLODetector:
         if self.tree_model is not None:
             detections += self._run(self.tree_model, image, self.tree_conf, TREE_CLASSES)
         return remove_fragments(detections)
+
+    def detect_people(self, image, conf=PAIR_PERSON_CONF, nms_iou=PAIR_NMS_IOU):
+        """
+        People only, with settings for INTERACTING people (used by the semantic
+        model, in training and at prediction time). Two hugging people have
+        boxes that overlap a lot, and YOLO's duplicate removal (NMS, IoU 0.7)
+        then drops one of them; the person behind is also partly hidden, so
+        scores lower. On HII hug photos where detect() found 1 person,
+        conf 0.25 + NMS IoU 0.9 found both people in 41 of 82.
+        """
+        if isinstance(image, str):
+            image = cv2.imread(image)
+        people = []
+        for result in self.model(image, conf=conf, iou=nms_iou, classes=[0], verbose=False):
+            for box in result.boxes:
+                x1, y1, x2, y2 = map(int, box.xyxy[0].tolist())
+                people.append({"label": "person", "class_name": "person",
+                               "confidence": float(box.conf[0]), "bbox": (x1, y1, x2, y2)})
+        return people
 
 
 def _area(box):

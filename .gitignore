@@ -14,8 +14,18 @@ models/*.pkl
 # Data: ignore images, keep the CSVs
 data/**/*.jpg
 data/**/*.jpeg
+data/**/*.jfif
 data/**/*.png
+data/**/*.webp
+data/**/*.avif
+data/**/*.gif
+data/**/*.heic
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
 data/**/*.mp4
+# drop folder for new photos (add_own_photos.py) and its processed originals
+data/semantic/incoming/
 
 # Generated output
 runs/
