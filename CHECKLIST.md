@@ -14,11 +14,11 @@ the next phase until it holds.
 | 0. Setup | ✅ Done, tested on 6 real photos, committed and pushed |
 | 1. Spatial model | ✅ Done, committed and pushed (f87a4d8) |
 | 2. Semantic model | ✅ Done: Random Forest, 82.1% accuracy (5-fold CV, 503 photos); merged into main (PR #1) |
-| 3. Validation | ✅ Done: `validate.py`, checked on the 6 validation photos; only the commit is left (yours) |
-| 4. Database and queries | ⬜ Not started |
+| 3. Validation | ✅ Done: `validate.py`, checked on the 6 validation photos; merged into main (PR #2) |
+| 4. Database and queries | ✅ Done: SET3 (51 photos) in SQLite, 5 queries + inference work; right interaction stored for 32/51 = 63% (84% when it answers); only the commit is left (yours) |
 | 5. Evaluation, report, demo | ⬜ Not started |
 
-**Next up:** commit Phase 3; collect SET3 (15–20 new photos) for Phase 4.
+**Next up:** commit Phase 4 → Phase 5 (evaluation, report, demo).
 
 **What exists now:**
 - `src/detection/yolo_detector.py`: hybrid detector (`detect(img)` → `{label, class_name, confidence, bbox}`) and `detect_people(img)` (settings for interacting pairs)
@@ -218,32 +218,60 @@ the next phase until it holds.
 ## Phase 4: Database and queries, Steps 4–5 (`src/database/`)
 
 **SET3**
-- [ ] 15–20 new images (not from SET1 or SET2) mixing people, cars and trees → `data/set3/`
-- [ ] `data/set3/t1.csv` filled by hand: `ImageId, Path, Concept, Event, Location, Time`, with varied values
+- [x] 28 new images → `data/set3/set3_01.jpg` … `set3_28.jpg` (`prepare_set3.py`: converted, renamed, checked against SET1 with the near-duplicate hash: none in the training data). Truth: handshake 01 02 08 09 11 12 13 14; high_five 10 15–19; hug 05 06 26 28; holding_hands 03 04 07 27; no_interaction 20–25
+- [x] `data/set3/t1.csv`: values proposed by Claude from what each web photo shows and approved by you (not real metadata; say so in the report). 6 locations (Beirut 10, Cedars 7, Byblos 6, Batroun 3, Jounieh 3, Tyre 1), shared events (conference, office meeting, hiking trip, dealership visit, ...)
 
-**Schema** (`src/database/db.py`, SQLite → `db/`)
-- [ ] `T1(ImageId PK, Path, Concept, Event, Location, Time)`
-- [ ] `T2(Id PK, PersonId, Name, RelatedPersonId, SRel, ImageId FK)`
-- [ ] `T3(Id PK, ObjectId, Desc, Name, RelatedObjectId, SPRel, Distance, ImageId FK)`
-- [ ] `PersonId` / `ObjectId` unique globally; `Name` = "to be filled later"
+**Schema** (`src/database/db.py`, SQLite → `db/mdip.sqlite`, gitignored)
+- [x] `T1(ImageId PK, Path, Concept, Event, Location, Time)`
+- [x] `T2(Id PK, PersonId, Name, RelatedPersonId, SRel, Confidence, ImageId FK)`
+- [x] `T3(Id PK, ObjectId, Desc, Name, RelatedObjectId, SPRel, Distance, ImageId FK)`
+- [x] Added to the brief's example tables: `RelatedPersonId` / `RelatedObjectId` (who the relation is with; needed for "A handshake B" and the inference) and `Distance` (near/far) in T3
+- [x] `PersonId` / `ObjectId` unique over the whole database; a person has the same id in T2 and T3; `Name` = NULL ("to be filled later on"), filled with `set_name()` / menu option 8
 
-**Populate**
-- [ ] Load `t1.csv` into T1
-- [ ] Run the validate pipeline on each SET3 image
-- [ ] T2: each semantic relation in both directions (A→B, B→A)
-- [ ] T3: each spatial relation plus its inverse (left↔right, above↔below; overlap/near/far unchanged)
-- [ ] Spot-check 3 images against their annotated outputs
+**Populate** (`src/database/populate.py`)
+- [x] Load `t1.csv` into T1
+- [x] Run the validate pipeline (`analyze_image`) on each image; annotated image saved to `outputs/validation/`
+- [x] T2: each semantic relation in both directions (A→B, B→A); `unknown` is not stored
+- [x] T3: each spatial relation plus its inverse (left↔right, above↔below; overlap/near/far unchanged)
+- [x] Tested on the 6 validation photos (scratch database): 6 images, 10 T2 rows, 1,056 T3 rows
+- [x] Run on SET3 (2026-12-01): 28 images, 104 T2 rows, 632 T3 rows
+- [x] Spot-check: 12 (handshake, stored 1.00), 19 (high five + car overlapping both people), 01 (crowded: the handshake is stored on the wrong pair)
+- [x] SET3 semantic accuracy, per image (does T2 contain the true interaction?): **18 / 28**
+  - 2 wrong: 11 (crowded ceremony, all pairs no_interaction), 20 (two men standing apart → holding_hands 70%)
+  - 8 nothing stored: tight hugs 05 06 26 28 (one merged person box, also with YOLO-pose); 03 (children too small); 13, 15, 23 (confidence < 50% → unknown, correctly not stored)
+  - Tested and reverted: re-using the training pair routine inside validate.py. It recovered none of the hugs and added a duplicate person in photo 01 (a fake hug at 94%)
+- [x] **Fresh test, 2026-12-01:** 23 random free web photos added to SET3 as `set3_29`–`set3_51` (Wikimedia Commons categories Handshakes, High fives, Hugging, Children / Female people holding hands; unused PASCAL VOC two-person photos for no_interaction). 50 drawn at random, 27 rejected by eye (posters, old portraits, collages, crowds); none is a near-copy of a training photo. Truth in `data/set3/truth.csv`, licenses and authors in `data/set3/web_sources.csv`, T1 values marked "random web sample"
+- [x] `src/database/evaluate_set3.py`: end-to-end score (does T2 contain the true interaction?) without touching the database
+- [x] **Pose model comparison** (`YOLO_POSE_WEIGHTS` environment variable; MediaPipe always tried first, YOLO-pose only as fallback):
 
-**Queries** (`src/database/queries.py`)
-- [ ] Simple: images with a handshake
-- [ ] Simple: images where a car is left of a tree
-- [ ] Simple: images where a person overlaps a car
-- [ ] Join: images at Location X with a hug
-- [ ] Join: images from Event Y where people hold hands and a car is near a person
-- [ ] Inference: `A handshake B ∧ B no_interaction C (same image, A ≠ C) ⇒ A no_interaction C`, as a SQL self-join
-  - [ ] Inferred facts printed apart from detected ones, tagged `[inferred]`
-  - [ ] Skip inferred facts that conflict with a detected relation
-- [ ] `main.py`: menu to run validate, populate and each query
+  | | first 28 | new 23 (never tuned on) | all 51 | correct when it answers |
+  |---|---|---|---|---|
+  | yolov8n-pose (small, kept) | 18 (64%) | 14 (61%) | **32 (63%)** | 32/38 = 84% |
+  | yolov8m-pose (medium) | 19 (68%) | 14 (61%) | 33 (65%) | 33/37 = 89% |
+
+  Medium is no better on the fresh photos, makes a new wrong guess on validation photo test 5 (holding_hands 61% instead of unknown), and its fallback is ~4.6× slower (0.37 s vs 0.08 s per image). **Kept the small model.** Tight hugs stay unsolved with both: the medium model draws two near-identical boxes around one merged couple, not two people
+- [x] Tested and reverted: splitting a merged person box when the pose model finds 2 people inside it (rescued no hug, lost a photo with the small model)
+- [x] Database refilled with all 51 photos: 368 T2 rows, 1,408 T3 rows; inference: 1 new fact, 18 agree, 1 skipped
+- Known limit: cropped close-up vehicles (dealership photos 12–14) score 0.14–0.27 in YOLO, below the 0.4 threshold, so no car is stored for them
+
+**Queries** (`src/database/queries.py`, `python -m src.database.queries`)
+- [x] Simple: images with a handshake (validation photos: test 3 and test 4)
+- [x] Simple: images where a car is left of a tree
+- [x] Simple: images where a person overlaps a car
+- [x] Join: images at Location X with a hug
+- [x] Join: images from Event Y where people hold hands and a car is near a person
+- [x] Inference: `A handshake B ∧ B no_interaction C (same image, A ≠ C) ⇒ A no_interaction C`, as a SQL self-join of T2
+  - [x] Inferred facts printed apart from detected ones, tagged `[inferred]`
+  - [x] Facts that conflict with a detected relation are skipped (the detected one wins); facts the model also found are counted as `[agrees]`. New facts appear where the model said `unknown`
+- [x] 7 tests on a hand-made database with known answers (`tests/test_database.py`): both directions, inverses, unknown not stored, unique ids, the 5 queries, inference new / conflict / confirmed, names, re-adding an image
+- [x] `main.py`: menu to run validate, populate, each query, inference, naming, counts
+- [x] Results on SET3:
+  - handshake → 01 02 08 09 12 14 (all real handshakes; 11 and 13 missed)
+  - high_five → 10 16 17 18 19 (all real; 15 missed)
+  - person overlaps a car → 19; car left of a tree → none (only photo 19 has both, and there the car overlaps the tree): correct
+  - Cedars + holding_hands → 04 07 27 (all real); Cedars + hug → none (the Cedars hugs 05 and 26 were not detected)
+  - road trip + high_five + car near a person → 19 ✅ (the brief-style example "holding hands + car" has no matching photo in SET3: no holding-hands photo has a car)
+  - Inference: 1 new fact (`[inferred]` person 41 no_interaction person 40, image 09), 8 agree with the model, 1 skipped (image 01: the model said holding_hands)
 
 **Done when:** the database fills automatically from SET3 and every query returns the correct images.
 

@@ -11,6 +11,7 @@ Usage:
     # kps["l_wrist"] -> (x_px, y_px, visibility) in FULL-IMAGE pixels
     # kps is None if MediaPipe finds no pose in the crop
 """
+import os
 from pathlib import Path
 
 import cv2
@@ -83,7 +84,9 @@ def _to_keypoints(landmarks, crop_box):
 # together (a hug: 0 of 34 test photos). YOLO-pose detects every person and
 # their skeleton in one pass and separated about a third of them.
 # ---------------------------------------------------------------------------
-YOLO_POSE_WEIGHTS = "yolov8n-pose.pt"   # downloaded by ultralytics on first use (gitignored)
+# downloaded by ultralytics on first use (gitignored); override with the
+# environment variable YOLO_POSE_WEIGHTS (e.g. yolov8m-pose.pt) to compare models
+YOLO_POSE_WEIGHTS = os.environ.get("YOLO_POSE_WEIGHTS", "yolov8n-pose.pt")
 COCO_KEYPOINTS = {"nose": 0, "l_shoulder": 5, "r_shoulder": 6, "l_elbow": 7, "r_elbow": 8,
                   "l_wrist": 9, "r_wrist": 10, "l_hip": 11, "r_hip": 12}
 _yolo_pose = None
