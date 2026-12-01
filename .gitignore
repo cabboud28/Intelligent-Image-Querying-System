@@ -26,6 +26,9 @@ data/**/*.tiff
 data/**/*.mp4
 # drop folder for new photos (add_own_photos.py) and its processed originals
 data/semantic/incoming/
+data/set3/incoming/
+# raw web downloads for SET3 (the kept photos and their licenses are in data/set3/web_sources.csv)
+data/set3/web_raw/
 
 # Generated output
 runs/

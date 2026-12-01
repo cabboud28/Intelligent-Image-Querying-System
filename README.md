@@ -133,6 +133,38 @@ Persons more than 2 body heights apart are `no_interaction` without running the
 model; missing skeletons or a confidence below 50% give `unknown`.
 `analyze_image(path)` returns the same results for the database (Phase 4).
 
+## Database and queries (Phase 4)
+
+SQLite database `db/mdip.sqlite` with the brief's tables:
+
+- `T1(ImageId, Path, Concept, Event, Location, Time)`: one row per SET3 image, from `data/set3/t1.csv`
+- `T2(PersonId, Name, RelatedPersonId, SRel, Confidence, ImageId)`: semantic relations, both directions
+- `T3(ObjectId, Desc, Name, RelatedObjectId, SPRel, Distance, ImageId)`: spatial relations and their inverses
+
+```powershell
+python -m tests.test_database                            # 7 tests on a small database with known answers
+python -m src.database.prepare_set3                      # photos in data\set3\incoming -> set3_NN.jpg + t1.csv rows
+python -m src.database.populate --reset                  # data\set3\t1.csv -> db\mdip.sqlite (runs both models)
+python -m src.database.queries --location Beirut --event wedding
+python main.py                                           # menu: validate, populate, queries, inference, names
+```
+
+Query by inference (as in the brief): `A handshake B` and `B no_interaction C`
+⇒ `A no_interaction C`. Inferred facts are tagged `[inferred]`; if the model
+detected another relation for A and C, the detected one wins.
+
+End-to-end score on SET3 (51 photos, 23 of them random web photos added afterwards):
+
+```powershell
+python -m src.database.evaluate_set3                     # truth in data\set3	ruth.csv
+$env:YOLO_POSE_WEIGHTS="yolov8m-pose.pt"; python -m src.database.evaluate_set3   # compare a larger pose model
+```
+
+The right interaction is stored for 32 of 51 images (63%), and 84% of the stored
+answers are right. Tight hugs (one merged person box) and very cropped cars are
+the main misses; the larger yolov8m-pose model did not help on new photos and is
+4.6x slower, so the small one is kept (see CHECKLIST.md).
+
 ## Design decisions
 
 - **Semantic classes (5):** no_interaction, handshake, high_five, hug, holding_hands.

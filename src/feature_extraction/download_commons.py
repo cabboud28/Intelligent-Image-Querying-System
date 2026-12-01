@@ -77,6 +77,8 @@ def main():
     parser.add_argument("--categories", nargs="+", required=True)
     parser.add_argument("--n", type=int, default=150)
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--out", type=Path, help="download here instead of the SET1 class folder "
+                        "(e.g. data/set3/incoming for test photos); license log -> <out>/sources.csv")
     args = parser.parse_args()
 
     titles = sorted({t for c in args.categories for t in category_files(c)
@@ -84,9 +86,11 @@ def main():
     print(f"{len(titles)} JPEG files in {len(args.categories)} categories")
     random.Random(args.seed).shuffle(titles)
 
-    out_dir = IMG_DIR / args.label
+    out_dir = args.out.resolve() if args.out else IMG_DIR / args.label
     out_dir.mkdir(parents=True, exist_ok=True)
-    known = [p for d in (out_dir, REJECTED / args.label) if d.exists() for p in d.glob("*.jpg")]
+    log_path = out_dir / "sources.csv" if args.out else LOG
+    # never take a photo that is (nearly) the same as ANY training photo
+    known = [p for d in (out_dir, IMG_DIR, REJECTED) if d.exists() for p in d.rglob("*.jpg")]
     hashes = [h for h in map(dhash, known) if h is not None]
     log, stats = [], {"copied": 0, "license": 0, "duplicate": 0, "failed": 0}
 
@@ -117,13 +121,13 @@ def main():
                 continue
             hashes.append(h)
             stats["copied"] += 1
-            log.append({"file": f"data/semantic/images/{args.label}/{name}", "dataset": "wikimedia_commons",
+            log.append({"file": str(target.relative_to(ROOT)).replace("\\", "/"), "dataset": "wikimedia_commons",
                         "original": f["page"], "original_folder": f["title"], "class": args.label,
                         "license": f["license"], "author": f["author"]})
             time.sleep(0.2)     # be gentle with the servers
     if log:
-        old = pd.read_csv(LOG) if LOG.exists() else pd.DataFrame()
-        pd.concat([old, pd.DataFrame(log)], ignore_index=True).to_csv(LOG, index=False)
+        old = pd.read_csv(log_path) if log_path.exists() else pd.DataFrame()
+        pd.concat([old, pd.DataFrame(log)], ignore_index=True).to_csv(log_path, index=False)
     print(f"copied {stats['copied']} | skipped: other license/type {stats['license']}, "
           f"duplicates {stats['duplicate']}, failed {stats['failed']}")
 
