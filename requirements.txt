@@ -14,7 +14,7 @@ mediapipe==1.2.3          # 1.x: Tasks API only (mp.solutions was removed)
 # Machine Learning
 scikit-learn==1.9.1
 
-# Data Processing
+# Data Processing (arrays and tables)
 numpy==1.26.4
 pandas==3.0.6
 

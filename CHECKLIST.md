@@ -6,24 +6,28 @@ Pipeline: **YOLO** (objects) → **MediaPipe Pose** (keypoints) → **features**
 Tick items as you go (`[x]`). Each phase ends with a **Done when** line; don't start
 the next phase until it holds.
 
-## Status (updated 2026-11-28)
+## Status (updated 2026-12-01)
 
 | Phase | Status |
 |---|---|
 | Decisions | ✅ Fixed |
 | 0. Setup | ✅ Done, tested on 6 real photos, committed and pushed |
 | 1. Spatial model | ✅ Done, committed and pushed (f87a4d8) |
-| 2. Semantic model | ✅ Done: Random Forest, 82.1% accuracy (5-fold CV, 503 photos); only the commit is left (yours) |
-| 3. Validation | ⬜ Not started |
+| 2. Semantic model | ✅ Done: Random Forest, 82.1% accuracy (5-fold CV, 503 photos); merged into main (PR #1) |
+| 3. Validation | ✅ Done: `validate.py`, checked on the 6 validation photos; only the commit is left (yours) |
 | 4. Database and queries | ⬜ Not started |
 | 5. Evaluation, report, demo | ⬜ Not started |
 
-**Next up:** commit Phase 2 → Phase 3 (validation on SET3).
+**Next up:** commit Phase 3; collect SET3 (15–20 new photos) for Phase 4.
 
 **What exists now:**
-- `src/detection/yolo_detector.py`: hybrid detector (`YOLODetector().detect(img)` → list of `{label, class_name, confidence, bbox}`)
-- `src/pose_estimation/pose.py`: `estimate_pose(img, bbox)` → 9 keypoints `(x, y, visibility)` in full-image pixels, or `None`
-- Weights: `yolov8n.pt`, `yolov8n-oiv7.pt` (project root) and `models/pose_landmarker_full.task`; all gitignored
+- `src/detection/yolo_detector.py`: hybrid detector (`detect(img)` → `{label, class_name, confidence, bbox}`) and `detect_people(img)` (settings for interacting pairs)
+- `src/pose_estimation/pose.py`: `estimate_pose(img, bbox)` (MediaPipe, 9 keypoints) and `yolo_pose_people(img)` (YOLO-pose fallback for overlapping people)
+- `src/classification/spatial_model.py`: `predict_spatial(boxA, boxB, W, H)` → (direction, distance)
+- `src/classification/semantic_model.py`: `predict_semantic(kp_a, box_a, kp_b, box_b)` / `predict_image(path)` → interaction + confidence
+- `src/classification/validate.py`: `analyze_image(path)` → all objects + spatial and semantic relations (input for Phase 4)
+- Weights: `yolov8n.pt`, `yolov8n-oiv7.pt`, `yolov8n-pose.pt` (project root, auto-downloaded) and `models/pose_landmarker_full.task`; trained models `models/spatial.pkl`, `models/semantic.pkl` (rebuild with the train scripts); all gitignored
+- Tests: `python -m tests.test_spatial` (8), `test_semantic` (6), `test_validate` (5), `test_installs`
 
 ---
 
@@ -57,7 +61,7 @@ the next phase until it holds.
 - [x] `.gitignore` (images, weights, `.task`, `outputs/`, `runs/`, `db/*.sqlite`)
 - [x] Git repository with a remote
 - [x] Create `data/set3/` (with `.gitkeep` files so the empty data folders are tracked)
-- [ ] Commit the `feature/detection-and-pose` branch and merge it into `main` (done by you, not by Claude)
+- [x] Commit the `feature/detection-and-pose` branch and merge it into `main` (done by you, not by Claude)
 
 **Smoke tests**
 - [x] `src/detection/yolo_detector.py`: keeps person/car/tree only, conf ≥ 0.4, lowercase labels, `draw_detections()`
@@ -74,7 +78,7 @@ the next phase until it holds.
   - test 4 (handshake + car): both people, 1 car (was 3 boxes before duplicate removal)
   - test 5 (traffic, child): 3 people incl. the child, 18 cars
   - test 6 (couple on car, palms): 2 people, 1 car, 21 palm trees (was 0 before the Palm tree fix)
-- [ ] Note for Phase 3: photos like test 5 (18 cars) and test 6 (21 trees) produce hundreds of object pairs, so validation should only label near pairs or the largest N objects
+- [x] Note for Phase 3 (resolved in `validate.py`: 25-object cap, table shows person + near pairs by default, the database gets all): photos like test 5 (18 cars) and test 6 (21 trees) produce hundreds of object pairs, so validation should only label near pairs or the largest N objects
 
 **Done when:** detection of person/car/tree and pose both work on real images, and the versions are pinned.
 
@@ -141,10 +145,10 @@ the next phase until it holds.
   - **PASCAL VOC 2012**: single-person actions only, no interactions; usable only as a no_interaction source (2 GB, Flickr terms)
   - **HIIv2** (Tanisik et al., 2021): 10 classes incl. handshaking, high five, hugging, talking; no license stated; download via tinyurl
 - [x] `src/feature_extraction/import_images.py`: copies a random sample per class into our folders, names files `<dataset>_<class>_<split>-<name>` (each web photo its own source), skips near-duplicates, logs origins in `data/semantic/imported.csv`
-- [ ] Check the license and availability of every dataset you use
-- [ ] At most 3–5 frames per video, spread apart in time
-- [ ] Vary distance, camera angle, lighting and background
-- [ ] Remove blurry, tiny or heavily occluded images, and images with 3+ prominent people
+- [x] Check the license and availability of every dataset you use (per photo in `data/semantic/imported.csv`; TV Human Interactions withdrawn and HIIv2 without a license: not used)
+- [x] At most 3–5 frames per video, spread apart in time (not applicable: no video frames were used)
+- [x] Vary distance, camera angle, lighting and background (6 sources, checked by eye)
+- [x] Remove blurry, tiny or heavily occluded images, and images with 3+ prominent people (visual check: 344 rejected with reasons in `rejected.csv`)
 - [x] Folders `data/semantic/images/<class>/` (the folder is the label, no CSV to edit by hand)
 - [x] File naming: `source__anything.jpg` (frames of one video share the source prefix); a file without `__` is its own source
 
@@ -154,7 +158,7 @@ the next phase until it holds.
 - [x] If MediaPipe gives no valid pair (fewer than 2 boxes, no pose, or both crops give the same skeleton: mean keypoint distance < 0.15 × height), YOLO-pose is tried with the same pair rules (`find_pair`). Tested and dropped: MediaPipe with `num_poses=2` on one crop around both (0 of 34 hugs separated)
 - [x] No fallback to a farther person unless the partner box is a duplicate of the main box (IoU > 0.8): the fallback mostly picked bystanders. Skip and log if no valid pair
 - [x] Tested and dropped: an automatic "hips inside the photo" close-up filter. Hip overshoot was 0–0.96 × height on approved photos and 0.20–1.57 on close-ups, so no threshold separated them; the visual check handles close-ups
-- [ ] Known limit: tight hugs often still give ONE person even with YOLO-pose (about 2 in 3 of the 34 test hugs). Report caveat: most hug rows come from YOLO-pose and most others from MediaPipe, so the model could partly learn the pose tool; the same routing is used at prediction time
+- Known limit: tight hugs often still give ONE person even with YOLO-pose (about 2 in 3 of the 34 test hugs). Report caveat: most hug rows come from YOLO-pose and most others from MediaPipe, so the model could partly learn the pose tool; the same routing is used at prediction time
 - [x] Sort the two people left to right (person 1 = left)
 - [x] Pose on each; skip and log if MediaPipe finds no pose
 - [x] **Changed:** low-visibility keypoints are NOT skipped. Hidden wrists are typical for hugs (hands behind the back), so skipping them would empty the hug class. MediaPipe still estimates their position; the lowest arm visibility is saved as `arm_vis` (not a feature) and logged
@@ -165,7 +169,7 @@ the next phase until it holds.
 - [x] 2 extra features:
   - [x] `box_iou` = IoU of the two person boxes (hug)
   - [x] `wrist_height` = (closest-wrists y − shoulders y) / `avg_h`; negative = above the shoulders (high five)
-- [ ] Optional, only if needed: `elbow_dist`
+- [x] Optional, only if needed: `elbow_dist` (not needed: the holding_hands/handshake confusion was fixed with `same_hand` instead)
 - [x] 6 tests in `tests/test_semantic.py` (angles, order of the people, scale, handshake values, high five, mirror = flipped image): `python -m tests.test_semantic`
 - [x] Saves `data/semantic/features.csv` (`ImagePath, SRel, source`, 8 features, `arm_vis, n_people, box1, box2`) and `skipped.csv` with reasons; incremental, so new photos can be added and the script re-run
 - [x] Check image per photo in `outputs/semantic_check/<class>/` (person 1 green, person 2 orange, features written on top)
@@ -192,16 +196,20 @@ the next phase until it holds.
 
 ## Phase 3: Validation, Step 3 (`src/classification/validate.py`)
 
-- [ ] `python -m src.classification.validate <image>`
-- [ ] Detect all persons, cars and trees
-- [ ] Spatial: every pair (`itertools.combinations`), ordered by x-center → `(direction, distance)`
-- [ ] Semantic: every person–person pair
-  - [ ] `body_dist > 2.0` → `no_interaction` without running the model
-  - [ ] Missing keypoints → `unknown`
-- [ ] Print a table: `A | B | Type | Relation`
-- [ ] Annotated image: numbered boxes, relation lines (near pairs only) → `outputs/validation/`
-- [ ] Return the results as a list of dicts (reused in Phase 4)
-- [ ] Test on 5 images with mixed relations and several people and objects
+- [x] `python -m src.classification.validate <image> [more images]`
+- [x] Detect all persons, cars and trees; keep at most 25 objects (person > car > tree, then largest). Was 10: that dropped 14 of the 21 trees in test 6
+- [x] Objects named per label from left to right: `person 1`, `person 2`, `car 1`, ...
+- [x] Spatial: every pair (`itertools.combinations`), A = the left object (smaller x-center) → `(direction, distance)`
+- [x] Semantic: every person–person pair
+  - [x] `body_dist > 2.0` → `no_interaction` without running the model
+  - [x] Missing keypoints → `unknown` (MediaPipe first, then the YOLO-pose fallback, matched to the person box by IoU ≥ 0.5)
+  - [x] Model confidence < 50% → `unknown` (added after test 5 gave "handshake 48%": a guess should not be stored as a fact)
+- [x] Print a table: `A | B | Type | Relation` (by default relations with a person + near pairs, with a count of the hidden far object-object pairs; `--all` prints all). Every relation is still returned for the database
+- [x] Annotated image → `outputs/validation/`: numbered boxes, grey lines for near pairs involving a person, magenta line + label for interactions
+- [x] `analyze_image()` returns `{image, W, H, objects, relations}` (reused in Phase 4)
+- [x] 5 tests for the pair logic in `tests/test_validate.py` (object cap and priority, naming, left/right order, body distance)
+- [x] Run on the 6 validation photos: test 4 → handshake 85% (correct); test 3 → handshake 93%; test 6 → holding_hands 82%; test 5 (crowded street, 3 people + 7 cars) → 45 spatial + 3 semantic relations, one pair `unknown` (low confidence)
+- [x] Your check of the annotated images (2026-12-01): all 6 correct; some trees missing. Fixed the cap; a few trees are still missed by the detector itself (Open Images tree model, low scores), known limit
 
 **Done when:** one command turns a multi-object image into the table and the annotated image.
 

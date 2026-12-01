@@ -119,6 +119,20 @@ To remove a bad photo, delete it from `data/semantic/images/<class>/` and run
 Check images with both skeletons are saved in `outputs/semantic_check/<class>/`.
 MediaPipe prints many `Sparsity tensors` warnings while loading; they are harmless.
 
+## Validation (Phase 3): both models on a new image
+
+```powershell
+python -m tests.test_validate                            # 5 tests for the pair logic
+python -m src.classification.validate "data\validation\images\test 4.jpg"
+```
+
+It prints a table `A | B | Type | Relation` (up to 25 objects; every object pair: spatial; every
+person pair: semantic; `--all` also prints far object-object pairs) and saves an
+annotated image in `outputs/validation/`.
+Persons more than 2 body heights apart are `no_interaction` without running the
+model; missing skeletons or a confidence below 50% give `unknown`.
+`analyze_image(path)` returns the same results for the database (Phase 4).
+
 ## Design decisions
 
 - **Semantic classes (5):** no_interaction, handshake, high_five, hug, holding_hands.
